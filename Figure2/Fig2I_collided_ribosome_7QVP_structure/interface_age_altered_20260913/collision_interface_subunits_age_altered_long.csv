@@ -1,0 +1,73 @@
+condition,protein,side,chain,human_gene,source,note,n_less_PK,n_more_PK,altered_regions,age_altered
+wt_d6,eS1,lead,SB,RPS3A,Juszkiewicz2018 interface 1,mRNA exit of stalled ribosome,1,0,250-261(less),True
+wt_d6,uS11,lead,SO,RPS14,Juszkiewicz2018 interface 1,,1,0,131-141(less),True
+wt_d6,eS26,lead,Sa,RPS26,Juszkiewicz2018 interface 1,,2,0,105-113(less);43-51(less),True
+wt_d6,eS28,lead,Sc,RPS28,Juszkiewicz2018 interface 1,,0,1,52-59(more),True
+wt_d6,uS4,coll,RJ,RPS9,Juszkiewicz2018 interface 1,with h16; mRNA entry of collided ribosome,1,0,156-172(less),True
+wt_d6,RACK1,lead,Sg,RACK1,Juszkiewicz2018 interface 2; Ikeuchi2019 head-to-head,,2,1,119-125(more);250-257(less);20-25(less),True
+wt_d6,uS3,coll,RD,RPS3,Juszkiewicz2018 interface 2,Ikeuchi2019 assigns uS3 C-tail to leading ribosome,0,0,,False
+wt_d6,uS10,coll,RU,RPS20,Juszkiewicz2018 interface 2; Ikeuchi2019 head-to-head,ZNF598/Hel2 ubiquitination target (K6/K8 yeast),3,0,35-44(less);22-30(less);22-34(less),True
+wt_d6,eS10,coll,RK,RPS10,Juszkiewicz2018 interface 2,ZNF598 primary target (mammals),0,1,100-115(more),True
+wt_d6,uS3,lead,SD,RPS3,Ikeuchi2019 head-to-head,C-terminal tail; Hel2 K212 (yeast),0,0,,False
+wt_d6,RACK1,coll,Rg,RACK1,Ikeuchi2019 head-to-head,RACK1-RACK1 contact in yeast,2,1,119-125(more);250-257(less);20-25(less),True
+wt_d6,eS7,lead,SH,RPS7,Ikeuchi2019 body-to-body,with ES6c of colliding,1,0,125-142(less),True
+wt_d6,eS27,lead,Sb,RPS27,Ikeuchi2019 body-to-body,with ES6c of colliding,1,1,62-68(more);5-14(less),True
+wt_d6,eS17,lead,SR,RPS17,Ikeuchi2019 platform-to-platform,,0,0,,False
+wt_d6,uS2,coll,RA,RPSA,Ikeuchi2019 platform-to-platform,,2,1,223-244(more);272-281(less);265-271(less),True
+wt_d6,eS21,coll,RV,RPS21,Ikeuchi2019 platform-to-platform,,2,0,65-71(less);64-71(less),True
+wt_d6,eL27,lead,LZ,RPL27,Ikeuchi2019 60S-40S,with ES6b of colliding,1,0,37-52(less),True
+wt_d6,eS4,coll,RE,RPS4X,Ikeuchi2019 60S-40S,C-terminal helix with ES31L of leading,0,0,,False
+wt_d9,eS1,lead,SB,RPS3A,Juszkiewicz2018 interface 1,mRNA exit of stalled ribosome,0,0,,False
+wt_d9,uS11,lead,SO,RPS14,Juszkiewicz2018 interface 1,,1,0,131-141(less),True
+wt_d9,eS26,lead,Sa,RPS26,Juszkiewicz2018 interface 1,,3,0,105-113(less);52-66(less);43-51(less),True
+wt_d9,eS28,lead,Sc,RPS28,Juszkiewicz2018 interface 1,,0,0,,False
+wt_d9,uS4,coll,RJ,RPS9,Juszkiewicz2018 interface 1,with h16; mRNA entry of collided ribosome,1,0,156-172(less),True
+wt_d9,RACK1,lead,Sg,RACK1,Juszkiewicz2018 interface 2; Ikeuchi2019 head-to-head,,5,1,119-125(more);250-257(less);186-194(less);219-225(less);144-155(less);20-25(less),True
+wt_d9,uS3,coll,RD,RPS3,Juszkiewicz2018 interface 2,Ikeuchi2019 assigns uS3 C-tail to leading ribosome,4,1,161-173(more);68-76(less);152-160(less);30-40(less);77-90(less),True
+wt_d9,uS10,coll,RU,RPS20,Juszkiewicz2018 interface 2; Ikeuchi2019 head-to-head,ZNF598/Hel2 ubiquitination target (K6/K8 yeast),4,0,35-44(less);22-30(less);22-34(less);100-116(less),True
+wt_d9,eS10,coll,RK,RPS10,Juszkiewicz2018 interface 2,ZNF598 primary target (mammals),1,1,100-115(more);72-80(less),True
+wt_d9,uS3,lead,SD,RPS3,Ikeuchi2019 head-to-head,C-terminal tail; Hel2 K212 (yeast),4,1,161-173(more);68-76(less);152-160(less);30-40(less);77-90(less),True
+wt_d9,RACK1,coll,Rg,RACK1,Ikeuchi2019 head-to-head,RACK1-RACK1 contact in yeast,5,1,119-125(more);250-257(less);186-194(less);219-225(less);144-155(less);20-25(less),True
+wt_d9,eS7,lead,SH,RPS7,Ikeuchi2019 body-to-body,with ES6c of colliding,0,1,169-178(more),True
+wt_d9,eS27,lead,Sb,RPS27,Ikeuchi2019 body-to-body,with ES6c of colliding,0,0,,False
+wt_d9,eS17,lead,SR,RPS17,Ikeuchi2019 platform-to-platform,,0,0,,False
+wt_d9,uS2,coll,RA,RPSA,Ikeuchi2019 platform-to-platform,,6,2,223-244(more);103-111(more);91-102(less);90-97(less);272-281(less);129-137(less);129-138(less);78-85(less),True
+wt_d9,eS21,coll,RV,RPS21,Ikeuchi2019 platform-to-platform,,2,0,65-71(less);64-71(less),True
+wt_d9,eL27,lead,LZ,RPL27,Ikeuchi2019 60S-40S,with ES6b of colliding,1,0,37-52(less),True
+wt_d9,eS4,coll,RE,RPS4X,Ikeuchi2019 60S-40S,C-terminal helix with ES31L of leading,0,0,,False
+polyq_d6,eS1,lead,SB,RPS3A,Juszkiewicz2018 interface 1,mRNA exit of stalled ribosome,1,0,250-261(less),True
+polyq_d6,uS11,lead,SO,RPS14,Juszkiewicz2018 interface 1,,0,0,,False
+polyq_d6,eS26,lead,Sa,RPS26,Juszkiewicz2018 interface 1,,1,0,43-51(less),True
+polyq_d6,eS28,lead,Sc,RPS28,Juszkiewicz2018 interface 1,,0,0,,False
+polyq_d6,uS4,coll,RJ,RPS9,Juszkiewicz2018 interface 1,with h16; mRNA entry of collided ribosome,1,0,156-172(less),True
+polyq_d6,RACK1,lead,Sg,RACK1,Juszkiewicz2018 interface 2; Ikeuchi2019 head-to-head,,2,1,119-125(more);250-257(less);20-25(less),True
+polyq_d6,uS3,coll,RD,RPS3,Juszkiewicz2018 interface 2,Ikeuchi2019 assigns uS3 C-tail to leading ribosome,0,0,,False
+polyq_d6,uS10,coll,RU,RPS20,Juszkiewicz2018 interface 2; Ikeuchi2019 head-to-head,ZNF598/Hel2 ubiquitination target (K6/K8 yeast),1,0,22-34(less),True
+polyq_d6,eS10,coll,RK,RPS10,Juszkiewicz2018 interface 2,ZNF598 primary target (mammals),0,0,,False
+polyq_d6,uS3,lead,SD,RPS3,Ikeuchi2019 head-to-head,C-terminal tail; Hel2 K212 (yeast),0,0,,False
+polyq_d6,RACK1,coll,Rg,RACK1,Ikeuchi2019 head-to-head,RACK1-RACK1 contact in yeast,2,1,119-125(more);250-257(less);20-25(less),True
+polyq_d6,eS7,lead,SH,RPS7,Ikeuchi2019 body-to-body,with ES6c of colliding,0,0,,False
+polyq_d6,eS27,lead,Sb,RPS27,Ikeuchi2019 body-to-body,with ES6c of colliding,1,0,5-14(less),True
+polyq_d6,eS17,lead,SR,RPS17,Ikeuchi2019 platform-to-platform,,0,0,,False
+polyq_d6,uS2,coll,RA,RPSA,Ikeuchi2019 platform-to-platform,,2,1,223-244(more);272-281(less);265-271(less),True
+polyq_d6,eS21,coll,RV,RPS21,Ikeuchi2019 platform-to-platform,,2,0,65-71(less);64-71(less),True
+polyq_d6,eL27,lead,LZ,RPL27,Ikeuchi2019 60S-40S,with ES6b of colliding,1,0,37-52(less),True
+polyq_d6,eS4,coll,RE,RPS4X,Ikeuchi2019 60S-40S,C-terminal helix with ES31L of leading,0,0,,False
+polyq_d9,eS1,lead,SB,RPS3A,Juszkiewicz2018 interface 1,mRNA exit of stalled ribosome,1,0,66-83(less),True
+polyq_d9,uS11,lead,SO,RPS14,Juszkiewicz2018 interface 1,,2,0,131-141(less);64-84(less),True
+polyq_d9,eS26,lead,Sa,RPS26,Juszkiewicz2018 interface 1,,3,2,71-77(more);52-62(more);105-113(less);52-66(less);43-51(less),True
+polyq_d9,eS28,lead,Sc,RPS28,Juszkiewicz2018 interface 1,,2,0,48-63(less);52-63(less),True
+polyq_d9,uS4,coll,RJ,RPS9,Juszkiewicz2018 interface 1,with h16; mRNA entry of collided ribosome,2,0,156-172(less);61-69(less),True
+polyq_d9,RACK1,lead,Sg,RACK1,Juszkiewicz2018 interface 2; Ikeuchi2019 head-to-head,,9,1,119-125(more);250-257(less);302-308(less);186-194(less);186-196(less);186-207(less);88-99(less);219-225(less);144-155(less);20-25(less),True
+polyq_d9,uS3,coll,RD,RPS3,Juszkiewicz2018 interface 2,Ikeuchi2019 assigns uS3 C-tail to leading ribosome,6,0,53-62(less);19-27(less);11-18(less);30-40(less);27-40(less);41-47(less),True
+polyq_d9,uS10,coll,RU,RPS20,Juszkiewicz2018 interface 2; Ikeuchi2019 head-to-head,ZNF598/Hel2 ubiquitination target (K6/K8 yeast),6,0,35-44(less);22-30(less);22-34(less);100-116(less);100-118(less);26-34(less),True
+polyq_d9,eS10,coll,RK,RPS10,Juszkiewicz2018 interface 2,ZNF598 primary target (mammals),2,1,100-115(more);72-80(less);13-24(less),True
+polyq_d9,uS3,lead,SD,RPS3,Ikeuchi2019 head-to-head,C-terminal tail; Hel2 K212 (yeast),6,0,53-62(less);19-27(less);11-18(less);30-40(less);27-40(less);41-47(less),True
+polyq_d9,RACK1,coll,Rg,RACK1,Ikeuchi2019 head-to-head,RACK1-RACK1 contact in yeast,9,1,119-125(more);250-257(less);302-308(less);186-194(less);186-196(less);186-207(less);88-99(less);219-225(less);144-155(less);20-25(less),True
+polyq_d9,eS7,lead,SH,RPS7,Ikeuchi2019 body-to-body,with ES6c of colliding,0,0,,False
+polyq_d9,eS27,lead,Sb,RPS27,Ikeuchi2019 body-to-body,with ES6c of colliding,1,0,5-14(less),True
+polyq_d9,eS17,lead,SR,RPS17,Ikeuchi2019 platform-to-platform,,2,0,50-59(less);82-97(less),True
+polyq_d9,uS2,coll,RA,RPSA,Ikeuchi2019 platform-to-platform,,4,3,223-244(more);196-204(more);103-111(more);272-281(less);179-186(less);265-271(less);78-85(less),True
+polyq_d9,eS21,coll,RV,RPS21,Ikeuchi2019 platform-to-platform,,2,0,65-71(less);64-71(less),True
+polyq_d9,eL27,lead,LZ,RPL27,Ikeuchi2019 60S-40S,with ES6b of colliding,2,0,29-36(less);37-52(less),True
+polyq_d9,eS4,coll,RE,RPS4X,Ikeuchi2019 60S-40S,C-terminal helix with ES31L of leading,2,0,56-63(less);12-22(less),True

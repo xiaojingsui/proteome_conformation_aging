@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="46pt" height="34pt" viewBox="0 0 46 34" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-19T17:30:53.584060</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 34 
+L 46 34 
+L 46 0 
+L 0 0 
+L 0 34 
+z
+" style="fill: none"/>
+  </g>
+  <g id="patch_2">
+   <path d="M 14.5 12.4 
+L 31.5 12.4 
+L 31.5 8.4 
+L 14.5 8.4 
+z
+" style="fill: #be1e2d"/>
+  </g>
+  <g id="text_1">
+   <text style="font-size: 5.6px; font-family: 'Arial'; text-anchor: middle; fill: #231f20" x="23" y="4.076953" transform="rotate(-0 23 4.076953)">PK accessibility</text>
+  </g>
+  <g id="text_2">
+   <text style="font-size: 5.6px; font-family: 'Arial'; text-anchor: middle; fill: #be1e2d" x="23" y="19.576953" transform="rotate(-0 23 19.576953)">More in</text>
+  </g>
+  <g id="text_3">
+   <text style="font-style: italic; font-size: 5.6px; font-family: 'Arial'; text-anchor: middle; fill: #be1e2d" x="23" y="26.276953" transform="rotate(-0 23 26.276953)">myosin-ts</text>
+  </g>
+ </g>
+</svg>

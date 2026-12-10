@@ -1,0 +1,26 @@
+# Core
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+matplotlib
+seaborn
+matplotlib-venn
+upsetplot
+statannot
+openpyxl
+requests
+tqdm
+pillow
+# Structures / sequences
+biopython
+gemmi
+tmtools
+# pymol-open-source is used by the Fig 5H/5I structure-building scripts (conda: conda-forge::pymol-open-source)
+# Notebook runners and page composition
+nbformat
+nbconvert
+nbclient
+ipykernel
+pymupdf

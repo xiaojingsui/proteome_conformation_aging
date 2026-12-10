@@ -1,0 +1,271 @@
+# ribosome_map_7QVP_q35d9_novelty_paletteF1_yellow.cxc  (palette F1 (yellow), 26 Oct 2026)
+# Q35 day 9 vs WT day 1, coloured by whether the region is also changed in WT day 9
+# PK accessibility: purple = less accessible, #00aeef = more accessible (adj p <= 0.05, >= 2-fold)
+# purple / cyan #00aeef = changed in both WT d9 and Q35 d9 (colour = Q35 direction)
+# red #D7301F (less) / yellow #F0E442 (more) = changed in Q35 d9 only (new)
+close session
+open 7QVP
+hide ribbons
+show atoms
+lighting flat
+lighting soft
+set bgColor white
+# --- 60S white ---
+color #1 white
+transparency #1 30 target a
+# --- 40S light blue ---
+select #1/RA,RB,RC,RD,RE,RF,RG,RH,RI,RJ,RK,RL,RN,RO,RP,RQ,RR,RS,RT,RU,RV,RW,RX,RY,RZ,Ra,Rb,Rc,Rd,Re,Rf,Rg,Rh,SA,SB,SC,SD,SE,SF,SG,SH,SI,SJ,SK,SL,SN,SO,SP,SQ,SR,SS,ST,SU,SV,SW,SX,SY,SZ,Sa,Sb,Sc,Sd,Se,Sg
+color sel lightblue
+transparency sel 30 target a
+select clear
+# --- Collision interface pink ---
+select #1/LZ,RD,RA,RE,RU,RV,Rg,SH,SR,Sb,Sg
+color sel pink
+transparency sel 10 target a
+select clear
+# --- View ---
+view matrix camera -0.19401,0.030906,0.98051,1665.3,0.4934,0.86696,0.070307,431.14,-0.84789,0.49742,-0.18345,78.35
+# --- PK accessibility changes ---
+select #1/LA:201-217
+select add #1/LJ:151-159
+select add #1/Li:2-32
+select add #1/Lr:2-11
+select add #1/MA:201-217
+select add #1/MJ:151-159
+select add #1/Mi:2-32
+select add #1/Mr:2-11
+select add #1/RA:103-111,223-244
+select add #1/RC:5-14,23-38,126-129
+select add #1/RK:100-115
+select add #1/RQ:2-15
+select add #1/RZ:50-50
+select add #1/Rd:2-12
+select add #1/Rf:6-14
+select add #1/Rg:119-125
+select add #1/SA:103-111,223-244
+select add #1/SC:5-14,23-38,126-129
+select add #1/SK:100-115
+select add #1/SQ:2-15
+select add #1/SZ:50-50
+select add #1/Sd:2-12
+select add #1/Sg:119-125
+name pk_shared_blue sel
+color pk_shared_blue #00aeef
+transparency pk_shared_blue 10 target a
+select clear
+select #1/LA:55-68,74-119,129-145,157-174,235-241
+select add #1/LB:38-44,88-115,187-193,379-385,394-402
+select add #1/LC:15-23,30-46,61-67,121-140,268-274
+select add #1/LD:99-107,203-212,226-248
+select add #1/LE:47-56,231-237
+select add #1/LF:81-88
+select add #1/LG:38-48,76-93
+select add #1/LH:15-21
+select add #1/LI:24-30,102-110
+select add #1/LJ:26-32,127-136
+select add #1/LL:75-92,152-167
+select add #1/LM:29-47
+select add #1/LO:103-111,166-172,195-203
+select add #1/LP:28-37,43-52,145-153
+select add #1/LQ:79-91
+select add #1/LS:6-15,96-111,163-171
+select add #1/LT:137-155
+select add #1/LV:49-66,132-140
+select add #1/LW:3-12,28-35,81-93
+select add #1/LX:2-14,76-86,89-96
+select add #1/LZ:37-52
+select add #1/La:66-76,140-147
+select add #1/Lb:27-33
+select add #1/Ld:44-50
+select add #1/Le:77-94
+select add #1/Lg:30-36,53-65,77-88,94-101
+select add #1/Lh:57-66,95-103
+select add #1/Li:128-144
+select add #1/Lk:38-50
+select add #1/Lp:28-36
+select add #1/Lr:47-58,76-84
+select add #1/MA:55-68,74-119,129-145,157-174,235-241
+select add #1/MB:38-44,88-115,187-193,379-385,394-402
+select add #1/MC:15-23,30-46,61-67,121-140,268-274
+select add #1/MD:99-107,203-212,226-248
+select add #1/ME:47-56,231-237
+select add #1/MF:81-88
+select add #1/MG:38-48,76-93
+select add #1/MH:15-21
+select add #1/MI:24-30,102-110
+select add #1/MJ:26-32,127-136
+select add #1/ML:75-92,152-167
+select add #1/MM:29-47
+select add #1/MO:103-111,166-172,195-203
+select add #1/MP:28-37,43-52,145-153
+select add #1/MQ:79-91
+select add #1/MS:6-15,96-111,163-171
+select add #1/MT:137-155
+select add #1/MV:49-66,132-140
+select add #1/MW:3-12,28-35,81-93
+select add #1/MX:2-14,76-86,89-96
+select add #1/MZ:37-52
+select add #1/Ma:66-76,140-147
+select add #1/Mb:27-33
+select add #1/Md:44-50
+select add #1/Me:77-94
+select add #1/Mg:30-36,53-65,77-88,94-101
+select add #1/Mh:57-66,95-103
+select add #1/Mi:128-144
+select add #1/Mk:38-50
+select add #1/Mp:28-36
+select add #1/Mr:47-58,76-84
+select add #1/RA:78-85,272-281
+select add #1/RC:130-135,232-238
+select add #1/RD:30-40
+select add #1/RF:64-72,115-127,173-182
+select add #1/RG:202-211
+select add #1/RI:16-23,26-35,60-74,101-110
+select add #1/RJ:156-172
+select add #1/RK:72-80
+select add #1/RO:131-141
+select add #1/RQ:36-48
+select add #1/RS:15-24,40-46,67-78,95-106
+select add #1/RT:63-76,93-102,130-136
+select add #1/RU:22-44,100-116
+select add #1/RV:64-71
+select add #1/RZ:51-57
+select add #1/Ra:43-66,105-113
+select add #1/Rf:24-33,46-63,84-93,107-121
+select add #1/Rg:20-25,144-155,186-194,219-225,250-257
+select add #1/Rh:120-138
+select add #1/SA:78-85,272-281
+select add #1/SC:130-135,232-238
+select add #1/SD:30-40
+select add #1/SF:64-72,115-127,173-182
+select add #1/SG:202-211
+select add #1/SI:16-23,26-35,60-74,101-110
+select add #1/SJ:156-172
+select add #1/SK:72-80
+select add #1/SO:131-141
+select add #1/SQ:36-48
+select add #1/SS:15-24,40-46,67-78,95-106
+select add #1/ST:63-76,93-102,130-136
+select add #1/SU:22-44,100-116
+select add #1/SV:64-71
+select add #1/SZ:51-57
+select add #1/Sa:43-66,105-113
+select add #1/Sg:20-25,144-155,186-194,219-225,250-257
+name pk_shared_purple sel
+color pk_shared_purple purple
+transparency pk_shared_purple 10 target a
+select clear
+select #1/LJ:39-46
+select add #1/LR:20-36
+select add #1/Lc:98-113
+select add #1/Li:100-108
+select add #1/MJ:39-46
+select add #1/MR:20-36
+select add #1/Mc:98-113
+select add #1/Mi:100-108
+select add #1/RA:196-204
+select add #1/RF:7-22
+select add #1/RG:99-107
+select add #1/RQ:131-138
+select add #1/RZ:44-49
+select add #1/Ra:71-77
+select add #1/Rh:144-151
+select add #1/SA:196-204
+select add #1/SF:7-22
+select add #1/SG:99-107
+select add #1/SQ:131-138
+select add #1/SZ:44-49
+select add #1/Sa:71-77
+name pk_new_blue sel
+color pk_new_blue #F0E442
+transparency pk_new_blue 10 target a
+select clear
+select #1/LB:162-169,251-261,323-334
+select add #1/LC:50-56,87-106,223-234,276-291
+select add #1/LG:11-17
+select add #1/LH:40-47,184-191
+select add #1/LI:117-127,129-139
+select add #1/LJ:33-35
+select add #1/LL:5-15
+select add #1/LM:24-28
+select add #1/LP:154-167
+select add #1/LQ:104-110
+select add #1/LR:154-162
+select add #1/LU:53-59
+select add #1/LV:27-46,114-123
+select add #1/LX:112-120,123-134
+select add #1/LZ:29-36
+select add #1/La:48-56,98-106
+select add #1/Ld:61-67
+select add #1/Lf:38-45,74-82
+select add #1/Lh:36-44
+select add #1/Ll:19-28
+select add #1/MB:162-169,251-261,323-334
+select add #1/MC:50-56,87-106,223-234,276-291
+select add #1/MG:11-17
+select add #1/MH:40-47,184-191
+select add #1/MI:117-127,129-139
+select add #1/MJ:33-35
+select add #1/ML:5-15
+select add #1/MM:24-28
+select add #1/MP:154-167
+select add #1/MQ:104-110
+select add #1/MR:154-162
+select add #1/MU:53-59
+select add #1/MV:27-46,114-123
+select add #1/MX:112-120,123-134
+select add #1/MZ:29-36
+select add #1/Ma:48-56,98-106
+select add #1/Md:61-67
+select add #1/Mf:38-45,74-82
+select add #1/Mh:36-44
+select add #1/Ml:19-28
+select add #1/RA:179-186,265-271
+select add #1/RB:66-83
+select add #1/RC:136-142,145-152,213-227,255-263
+select add #1/RD:11-29,41-47,53-62
+select add #1/RE:12-22,56-63
+select add #1/RF:30-42
+select add #1/RI:75-75
+select add #1/RJ:61-69
+select add #1/RK:13-24
+select add #1/RN:55-64
+select add #1/RO:64-84
+select add #1/RP:71-77
+select add #1/RR:50-59,82-97
+select add #1/RS:25-25,47-54
+select add #1/RT:91-92
+select add #1/RU:117-118
+select add #1/RW:4-19
+select add #1/RZ:66-76
+select add #1/Rb:5-14
+select add #1/Rc:48-63
+select add #1/Re:115-125
+select add #1/Rf:83-83,103-106
+select add #1/Rg:88-99,195-207,302-308
+select add #1/SA:179-186,265-271
+select add #1/SB:66-83
+select add #1/SC:136-142,145-152,213-227,255-263
+select add #1/SD:11-29,41-47,53-62
+select add #1/SE:12-22,56-63
+select add #1/SF:30-42
+select add #1/SI:75-75
+select add #1/SJ:61-69
+select add #1/SK:13-24
+select add #1/SN:55-64
+select add #1/SO:64-84
+select add #1/SP:71-77
+select add #1/SR:50-59,82-97
+select add #1/SS:25-25,47-54
+select add #1/ST:91-92
+select add #1/SU:117-118
+select add #1/SW:4-19
+select add #1/SZ:66-76
+select add #1/Sb:5-14
+select add #1/Sc:48-63
+select add #1/Se:115-125
+select add #1/Sg:88-99,195-207,302-308
+name pk_new_purple sel
+color pk_new_purple #D7301F
+transparency pk_new_purple 10 target a
+select clear

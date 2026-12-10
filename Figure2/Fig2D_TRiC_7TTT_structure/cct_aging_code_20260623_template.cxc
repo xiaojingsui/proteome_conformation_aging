@@ -1,0 +1,74 @@
+# --- 1. INITIALIZE & LOAD ---
+close session
+open 7TUB
+hide
+show cartoons
+surface #1
+hide pseudobonds
+# Lighting sequence
+lighting flat
+lighting soft
+set bgColor white
+
+
+# --- 2. Color the Base Subunits (High Contrast Palette) ---
+# We apply these colors to the surface to distinguish chains
+# Alpha (CCT1) - Grey
+color #1/G #808080
+# Beta  (CCT2) - Green 
+color #1/E #66BB6A 
+# Gamma (CCT3) - Salmon
+color #1/H #DB7093  
+# Delta (CCT4) - Light Blue
+color #1/F #EEDD82  
+# Epsilon (CCT5) - crimson
+color #1/D #E2725B  
+# Zeta  (CCT6) - Lavender
+color #1/I #FCCDE5 
+# Eta   (CCT7) - Pink
+color #1/C #4682B4 
+# Theta (CCT8) - purple
+color #1/B #9370DB     
+
+# Color Tubulin Black
+color #1/A black
+
+# --- 3. SET BASE TRANSPARENCY ---
+transparency #1 85 target cs
+select clear
+
+
+# --- 5. Apply LiP-MS Highlights (SOLID SURFACE PATCHES) ---
+# Logic: Color the specific surface patch -> Set Transparency to 0 (Solid)
+
+# Chain G (Alpha)
+color #1/G:54-63 #00aeef; transparency #1/G:54-63 0 target cs
+color #1/G:299-309 purple; transparency #1/G:299-309 0 target cs
+
+# Chain I (Zeta)
+color #1/I:16-28 purple; transparency #1/I:16-28 0 target cs
+
+# Chain E (Beta)
+color #1/E:15-25 purple; transparency #1/E:15-25 0 target cs
+color #1/E:32-40 purple; transparency #1/E:32-40 0 target cs
+color #1/E:491-500 purple; transparency #1/E:491-500 0 target cs
+color #1/E:264-272 purple; transparency #1/E:264-272 0 target cs
+color #1/E:309-322 purple; transparency #1/E:309-322 0 target cs
+color #1/E:133-143 purple; transparency #1/E:133-143 0 target cs
+
+# Chain D (Epsilon)
+color #1/D:266-275 purple; transparency #1/D:266-275 0 target cs
+color #1/D:81-89 purple; transparency #1/D:81-89 0 target cs
+color #1/D:248-261 purple; transparency #1/D:248-261 0 target cs
+color #1/D:515-525 purple; transparency #1/D:515-525 0 target cs
+
+# Chain B (Theta)
+color #1/B:422-429 purple; transparency #1/B:422-429 0 target cs
+color #1/B:441-450 purple; transparency #1/B:441-450 0 target cs
+color #1/B:440-450 purple; transparency #1/B:440-450 0 target cs
+color #1/B:243-254 #00aeef; transparency #1/B:243-254 0 target cs
+
+# --- 6. Set Camera View ---
+view matrix camera 0.21084,-0.97645,0.045688,194.25,0.97314,0.20525,-0.10423,131.81,0.092401,0.066438,0.9935,545.17
+
+log "Applied Colored Surface with Solid Patches."

@@ -1,0 +1,32 @@
+# ChimeraX Script for _wt_d9
+# --- 1. INITIALIZE & LOAD ---
+close session
+open 7KRJ
+hide
+show cartoons
+surface #1
+hide pseudobonds
+lighting flat
+lighting soft
+set bgColor white
+# --- 2. Tint Each Chain ---
+# We apply these colors to the surface to distinguish chains
+color #1/A #80B1D3 target s
+color #1/B #BEBADA target s
+color #1/C #8DD3C7 target s
+color #1/D #FDB462 target s
+# --- 3. SET BASE TRANSPARENCY ---
+transparency #1 85 target cs
+select clear
+# --- 4. VIEW ANGLE ---
+view matrix camera 0.15249,-0.98687,0.05318,150.84,-0.88751,-0.16041,-0.43196,-15.02,0.43482,0.018672,-0.90032,-178.31
+
+# --- 5. ANNOTATE PK CHANGES (Blue & Purple Groups) ---
+
+# Define RED Group
+select #1/A:719-729,694-718,88-100,175-182,621-631
+select add #1/B:719-729,694-718,88-100,175-182,621-631
+name my_red_regions sel
+color my_red_regions purple
+transparency my_red_regions 0 target cs
+select clear

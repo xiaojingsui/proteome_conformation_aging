@@ -1,0 +1,13 @@
+figure,category,fraction,condition,observed,n_sig,K_PN,expected,fold,raw_p,FDR
+Fig1F,proteostasis network,Conformation (PK),WT day 9 vs day 1,443.0,1754.0,2288.0,198.45,2.232,1.524959106563314e-66,5.654342754672962e-64
+Fig1F,proteostasis network,Total abundance,WT day 9 vs day 1,139.0,871.0,2288.0,98.55,1.41,1.5189011924431182e-05,0.00038731980407299515
+Fig1F,proteostasis network,Solubility,WT day 9 vs day 1,130.0,847.0,2288.0,95.83,1.357,0.00016884935043478335,0.005682499150004651
+Fig4F,proteostasis network,Conformation (PK),Q40 vs WT (day 1),201.0,762.0,2288.0,86.22,2.331,4.856543285179517e-32,4.856543285179517e-32
+Fig4F,proteostasis network,Total abundance,Q40 vs WT (day 1),10.0,234.0,2288.0,26.48,0.378,0.9999632528781477,0.9999632528781477
+Fig4F,proteostasis network,Solubility,Q40 vs WT (day 1),27.0,236.0,2288.0,26.7,1.011,0.5062214856032862,0.5062214856032862
+Fig1F,"protein metabolic process, PN removed",Conformation (PK),WT day 9 vs day 1,164.0,,,104.4802690139452,1.5696743657705414,1.2607337543653704e-09,1.3034197988924804e-11
+Fig1F,"protein metabolic process, PN removed",Solubility,WT day 9 vs day 1,161.0,,,97.07645138957571,1.6584866638140066,2.977102519602115e-11,6.508963166846896e-14
+Fig1F,"protein metabolic process, PN removed",Total abundance,WT day 9 vs day 1,163.0,,,99.06834141034517,1.6453288475361394,4.035868172691178e-11,1.401102432011866e-13
+Fig4F,"protein metabolic process, PN removed",Conformation (PK),Q40 vs WT (day 1),23.0,,,23.009491809511985,0.9995874828705231,0.5307755491238125,1.0
+Fig4F,"protein metabolic process, PN removed",Solubility,Q40 vs WT (day 1),6.0,,,7.1498420877014635,0.8391793729711426,0.7235209599131744,1.0
+Fig4F,"protein metabolic process, PN removed",Total abundance,Q40 vs WT (day 1),10.0,,,7.279839216568762,1.3736567117087157,0.19452832399891434,0.3853686431890446

@@ -1,0 +1,60 @@
+# Ca displacement painted on the substrate-engaged 26S proteasome
+# Geometry: 6MSE (state E_B) - the same particle, state and camera as the PK figure.
+# Values: per-residue Ca displacement substrate-free -> substrate-engaged E_D2
+#   (6MSK), transferred by chain/residue. 13041 of 13402 residues carry a
+#   value; the rest are unmodelled in the substrate-free reference and take the
+#   no-value grey.
+#   Substrate-free reference: 5GJR (human 26S resting state, 3.5 A) for every
+#   residue except the segments below, which 5GJR does not model and which are
+#   referenced instead to 9NKF (human substrate-free 26S, SA-like, 2.9 A):
+#     Rpn1 (chain f) residues 1-105
+#     Rpn3 (chain V) residues 54-56, 102-103, 117-159, 497
+#   Those segments are referenced to a DIFFERENT resting-state model from their
+#   neighbours. The two depositions are independent, and where both model the same
+#   subunit their displacements disagree by several A, so read a spliced segment as
+#   "this region moves by about this much", not as a residue-level number
+#   comparable to the residue next to it. Per-subunit disagreement:
+#       Rpn1  713 shared residues, median disagreement 9.3 A, 95th pct 24.7 A
+#       Rpn3  395 shared residues, median disagreement 1.6 A, 95th pct 15.1 A
+# Regenerate with: python psm_displacement_Rpn1Nterm.py
+
+# --- 1. INITIALIZE & LOAD ---
+close session
+open 6MSE
+hide
+show cartoons
+surface #1
+hide pseudobonds
+lighting flat
+lighting soft
+set bgColor white
+
+# --- 2. REMOVE SUBSTRATE AND LIGANDS ---
+delete /u,v
+delete ligand
+delete ions
+delete solvent
+
+# --- 3. DISPLACEMENT COLOURING (0-45 A, values clamped at 45) ---
+open proteasome_map_6MSE_displacement_Rpn1Nterm.defattr
+color byattribute r:displacement #1 palette 0,#f4f4f4:11.25,#bbbbbb:22.5,#787878:33.75,#393939:45,#0a0a0a noValueColor #dfe6ea target as
+
+# single-hue alternatives - swap in one of these for the line above
+# color byattribute r:displacement #1 palette 0,#f8f3ed:11.25,#e3c7a5:22.5,#c29064:33.75,#8e572f:45,#432610 noValueColor #dfe6ea target as   # sepia
+# color byattribute r:displacement #1 palette 0,#eff4fa:11.25,#acc8e3:22.5,#6893c1:33.75,#2f5b8c:45,#0a2342 noValueColor #dfe6ea target as   # navy
+
+# --- 4. BASE TRANSPARENCY (same as the PK figure) ---
+# A single-hue ramp carries its signal in lightness alone, and 85% transparency
+# compresses exactly that channel. 40 keeps the pale core readable while the dark
+# movers still read; use 0 (fully opaque) if the panel is printed small.
+transparency #1 40 target cs
+
+# alternatives
+# transparency #1 0 target cs    # opaque - maximum gradient contrast
+# transparency #1 85 target cs   # matches the PK panel exactly, washes the ramp out
+
+# --- 5. VIEW ANGLE (identical to the PK figure) ---
+view matrix camera -0.21081,0.96803,-0.13597,101.93,0.82151,0.10006,-0.56134,-240.11,-0.52979,-0.23003,-0.81634,-443.47
+
+# --- 6. SAVE ---
+save proteasome_map_6MSE_displacement_Rpn1Nterm.png width 2000 supersample 3 transparentBackground true

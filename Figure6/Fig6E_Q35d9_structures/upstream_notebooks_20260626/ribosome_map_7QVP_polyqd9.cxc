@@ -1,0 +1,205 @@
+# ChimeraX Script for _polyq_d9
+# --- 1. INITIALIZE & LOAD ---
+close session
+open 7QVP
+hide ribbons
+show atoms
+lighting flat
+lighting soft
+set bgColor white
+# --- 2. Color 60S & 40S ---
+# --- COLOR 60S (white) ---
+# Make the 60S (and everything initially) White and 90% Transparent
+color #1 white
+transparency #1 30 target a
+# --- COLOR 40S (Light Blue & SOLID) ---
+# Select the 40S chains
+select #1/RA,RB,RC,RD,RE,RF,RG,RH,RI,RJ,RK,RL,RN,RO,RP,RQ,RR,RS,RT,RU,RV,RW,RX,RY,RZ,Ra,Rb,Rc,Rd,Re,Rf,Rg,Rh,SA,SB,SC,SD,SE,SF,SG,SH,SI,SJ,SK,SL,SN,SO,SP,SQ,SR,SS,ST,SU,SV,SW,SX,SY,SZ,Sa,Sb,Sc,Sd,Se,Sg
+# Color them light blue
+color sel lightblue
+transparency sel 30 target a
+# Clear selection
+select clear
+# --- 3. COLOR INTERFACE (Pink & SOLID) ---
+select #1/LZ,RD,RA,RE,RU,RV,Rg,SH,SR,Sb,Sg
+color sel pink
+transparency sel 10 target a
+select clear
+# --- 4. VIEW ANGLE ---
+view matrix camera -0.19401,0.030906,0.98051,1665.3,0.4934,0.86696,0.070307,431.14,-0.84789,0.49742,-0.18345,78.35
+
+# --- 5. ANNOTATE PK CHANGES (Blue & Purple Groups) ---
+
+# Define BLUE Group
+select #1/LR:20-36,22-32
+select add #1/MR:20-36,22-32
+select add #1/Ra:71-77,52-62
+select add #1/Sa:71-77,52-62
+select add #1/LT:147-155
+select add #1/MT:147-155
+select add #1/Rh:144-151
+select add #1/RA:223-244,196-204,103-111
+select add #1/SA:223-244,196-204,103-111
+select add #1/RF:7-22
+select add #1/SF:7-22
+select add #1/Li:100-108,2-32
+select add #1/Mi:100-108,2-32
+select add #1/Rf:107-121,6-14,6-14
+select add #1/RC:126-135,23-38,5-14
+select add #1/SC:126-135,23-38,5-14
+select add #1/RZ:44-52
+select add #1/SZ:44-52
+select add #1/LJ:39-46,151-159
+select add #1/MJ:39-46,151-159
+select add #1/Rg:119-125
+select add #1/Sg:119-125
+select add #1/Lr:2-11
+select add #1/Mr:2-11
+select add #1/RQ:131-138,2-15
+select add #1/SQ:131-138,2-15
+select add #1/LH:40-47
+select add #1/MH:40-47
+select add #1/RG:99-105,99-107
+select add #1/SG:99-105,99-107
+select add #1/Lp:28-34
+select add #1/Mp:28-34
+select add #1/LA:74-90,74-90,96-119,129-140,201-217
+select add #1/MA:74-90,74-90,96-119,129-140,201-217
+select add #1/RK:100-115
+select add #1/SK:100-115
+select add #1/Rd:2-12
+select add #1/Sd:2-12
+select add #1/Le:84-94
+select add #1/Me:84-94
+select add #1/Lc:100-113,98-113
+select add #1/Mc:100-113,98-113
+name my_blue_regions sel
+color my_blue_regions #00aeef
+transparency my_blue_regions 10 target a
+select clear
+
+# Define RED Group
+select #1/RR:50-59,82-97,82-97
+select add #1/SR:50-59,82-97,82-97
+select add #1/LF:81-88
+select add #1/MF:81-88
+select add #1/LW:3-12,28-35,81-93
+select add #1/MW:3-12,28-35,81-93
+select add #1/LC:40-46,276-291,61-67,121-140,15-23,98-106,223-234,223-234,50-56,87-97,87-97,30-39,30-45,268-274
+select add #1/MC:40-46,276-291,61-67,121-140,15-23,98-106,223-234,223-234,50-56,87-97,87-97,30-39,30-45,268-274
+select add #1/LR:154-162
+select add #1/MR:154-162
+select add #1/Lk:43-50,38-50
+select add #1/Mk:43-50,38-50
+select add #1/RT:93-101,93-102,130-136,91-101,63-76,69-76
+select add #1/ST:93-101,93-102,130-136,91-101,63-76,69-76
+select add #1/LS:6-15,163-171,96-105,96-111
+select add #1/MS:6-15,163-171,96-105,96-111
+select add #1/Ra:105-113,52-66,43-51
+select add #1/Sa:105-113,52-66,43-51
+select add #1/LQ:79-91,104-110
+select add #1/MQ:79-91,104-110
+select add #1/LT:137-155
+select add #1/MT:137-155
+select add #1/Lh:36-44,57-66,95-103
+select add #1/Mh:36-44,57-66,95-103
+select add #1/Rh:120-138
+select add #1/RA:272-281,179-186,265-271,78-85
+select add #1/SA:272-281,179-186,265-271,78-85
+select add #1/LE:231-237,47-56
+select add #1/ME:231-237,47-56
+select add #1/RO:131-141,64-84,64-84
+select add #1/SO:131-141,64-84,64-84
+select add #1/RD:53-62,19-27,11-18,30-40,27-40,41-47
+select add #1/SD:53-62,19-27,11-18,30-40,27-40,41-47
+select add #1/RB:66-83
+select add #1/SB:66-83
+select add #1/RI:101-110,66-75,16-23,27-35,26-33,60-74
+select add #1/SI:101-110,66-75,16-23,27-35,26-33,60-74
+select add #1/LV:114-123,36-46,27-35,28-35,132-140,49-55,49-66,49-66,52-66
+select add #1/MV:114-123,36-46,27-35,28-35,132-140,49-55,49-66,49-66,52-66
+select add #1/LX:89-96,123-134,2-14,76-86,112-120
+select add #1/MX:89-96,123-134,2-14,76-86,112-120
+select add #1/RF:173-182,64-72,174-182,115-122,115-127,30-42
+select add #1/SF:173-182,64-72,174-182,115-122,115-127,30-42
+select add #1/Lf:38-45,74-82
+select add #1/Mf:38-45,74-82
+select add #1/Li:128-144,130-144,131-144
+select add #1/Mi:128-144,130-144,131-144
+select add #1/Rf:84-93,83-89,103-121,24-33,46-63
+select add #1/RV:65-71,64-71
+select add #1/SV:65-71,64-71
+select add #1/LD:99-107,226-242,203-212,203-212,243-248
+select add #1/MD:99-107,226-242,203-212,203-212,243-248
+select add #1/LB:88-100,394-402,38-44,251-261,187-193,101-115,395-402,379-385,162-169,323-334
+select add #1/MB:88-100,394-402,38-44,251-261,187-193,101-115,395-402,379-385,162-169,323-334
+select add #1/RC:130-142,232-238,255-263,213-227,213-227,145-152
+select add #1/SC:130-142,232-238,255-263,213-227,213-227,145-152
+select add #1/RN:55-64
+select add #1/SN:55-64
+select add #1/Ll:19-28
+select add #1/Ml:19-28
+select add #1/LU:53-59
+select add #1/MU:53-59
+select add #1/RZ:51-57,66-76
+select add #1/SZ:51-57,66-76
+select add #1/LL:83-92,152-167,75-82,5-15,5-15
+select add #1/ML:83-92,152-167,75-82,5-15,5-15
+select add #1/LZ:29-36,37-52
+select add #1/MZ:29-36,37-52
+select add #1/LI:24-30,102-110,102-110,117-127,129-139
+select add #1/MI:24-30,102-110,102-110,117-127,129-139
+select add #1/LJ:26-35,127-136
+select add #1/MJ:26-35,127-136
+select add #1/RJ:156-172,61-69
+select add #1/SJ:156-172,61-69
+select add #1/Rg:250-257,302-308,186-194,186-196,186-207,88-99,219-225,144-155,20-25
+select add #1/Sg:250-257,302-308,186-194,186-196,186-207,88-99,219-225,144-155,20-25
+select add #1/Lr:76-84,47-58
+select add #1/Mr:76-84,47-58
+select add #1/RQ:36-48
+select add #1/SQ:36-48
+select add #1/LO:166-172,195-203,103-111
+select add #1/MO:166-172,195-203,103-111
+select add #1/Rc:48-63,52-63
+select add #1/Sc:48-63,52-63
+select add #1/LH:15-21,184-191,40-47
+select add #1/MH:15-21,184-191,40-47
+select add #1/LP:152-167,145-153,28-37,44-52,43-52
+select add #1/MP:152-167,145-153,28-37,44-52,43-52
+select add #1/RE:56-63,12-22
+select add #1/SE:56-63,12-22
+select add #1/RG:202-211
+select add #1/SG:202-211
+select add #1/Rb:5-14
+select add #1/Sb:5-14
+select add #1/Lp:28-36,29-36
+select add #1/Mp:28-36,29-36
+select add #1/Ld:61-67,44-50
+select add #1/Md:61-67,44-50
+select add #1/LA:94-119,74-93,235-241,157-163,164-174,164-174,129-144,129-145,55-64,55-68
+select add #1/MA:94-119,74-93,235-241,157-163,164-174,164-174,129-144,129-145,55-64,55-68
+select add #1/RP:71-77
+select add #1/SP:71-77
+select add #1/Lg:53-65,94-101,77-88,30-36
+select add #1/Mg:53-65,94-101,77-88,30-36
+select add #1/RK:72-80,13-24
+select add #1/SK:72-80,13-24
+select add #1/RW:13-19,4-19
+select add #1/SW:13-19,4-19
+select add #1/RS:46-54,67-78,67-78,95-106,40-46,15-25,15-24,15-25
+select add #1/SS:46-54,67-78,67-78,95-106,40-46,15-25,15-24,15-25
+select add #1/Lb:27-33
+select add #1/Mb:27-33
+select add #1/Re:115-125
+select add #1/Se:115-125
+select add #1/Le:84-94,77-83
+select add #1/Me:84-94,77-83
+select add #1/RU:35-44,22-30,22-34,100-116,100-118,26-34
+select add #1/SU:35-44,22-30,22-34,100-116,100-118,26-34
+select add #1/LM:24-47,30-47
+select add #1/MM:24-47,30-47
+name my_red_regions sel
+color my_red_regions purple
+transparency my_red_regions 10 target a
+select clear

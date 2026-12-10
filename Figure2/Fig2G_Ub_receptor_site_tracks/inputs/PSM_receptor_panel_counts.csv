@@ -1,0 +1,4 @@
+subunit,length,track,n_track_residues,n_in_2fold_peptide,label
+rpn-1,981,T1 site,36,7,7/36
+rpn-1,981,disp ≥10 Å,803,37,37/803
+rpn-13,406,Pru loops,23,3,3/23

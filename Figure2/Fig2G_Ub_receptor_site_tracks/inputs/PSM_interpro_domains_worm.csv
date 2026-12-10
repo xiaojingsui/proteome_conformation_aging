@@ -1,0 +1,104 @@
+particle,module,subunit,acc,ipr,name,type,tier,start,end,figure_label,drawn
+RP,"Base, non-ATPase",rpn-1,Q9GZH5,IPR016643,"26S proteasome regulatory complex, non-ATPase subcomplex, Rpn1 subunit",family,family (not drawn),5,974,,False
+RP,"Base, non-ATPase",rpn-1,Q9GZH5,IPR016024,Armadillo-type fold,homologous_superfamily,homologous superfamily,36,832,ARM fold,True
+RP,"Base, non-ATPase",rpn-1,Q9GZH5,IPR040892,"RPN1, N-terminal",domain,domain,44,340,N-term,True
+RP,"Base, non-ATPase",rpn-1,Q9GZH5,IPR011989,Armadillo-like helical,homologous_superfamily,homologous superfamily,345,868,ARM helical,True
+RP,"Base, non-ATPase",rpn-1,Q9GZH5,IPR002015,Proteasome/cyclosome repeat,repeat,repeat,783,814,PC,True
+RP,"Base, non-ATPase",rpn-1,Q9GZH5,IPR041433,"26S proteasome non-ATPase regulatory subunit RPN1, C-terminal",domain,domain,919,972,C-term,True
+RP,"Base, non-ATPase",rpn-13,A0A2K5ATW5,IPR044868,"Rpn13/ADRM1, Pru domain",domain,domain,13,131,Pru,True
+RP,"Base, non-ATPase",rpn-13,A0A2K5ATW5,IPR038633,"Proteasomal ubiquitin receptor Rpn13/ADRM1, Pru domain superfamily",homologous_superfamily,collapsed as near-duplicate,13,132,,False
+RP,"Base, non-ATPase",rpn-13,A0A2K5ATW5,IPR006773,Proteasomal ubiquitin receptor Rpn13/ADRM1,family,family (not drawn),17,345,,False
+RP,"Base, non-ATPase",rpn-13,A0A2K5ATW5,IPR038108,"RPN13, DEUBAD domain superfamily",homologous_superfamily,collapsed as near-duplicate,228,340,,False
+RP,"Base, non-ATPase",rpn-13,A0A2K5ATW5,IPR032368,"RPN13, DEUBAD domain",domain,collapsed as near-duplicate,230,333,,False
+RP,"Base, non-ATPase",rpn-13,A0A2K5ATW5,IPR044867,DEUBAD domain,domain,domain,239,346,DEUBAD,True
+RP,"Base, non-ATPase",rpn-2,Q18115,IPR016642,"26S proteasome regulatory complex, non-ATPase subcomplex, Rpn2/Psmd1 subunit",family,family (not drawn),14,963,,False
+RP,"Base, non-ATPase",rpn-2,Q18115,IPR048570,"26S proteasome non-ATPase regulatory subunit 1/RPN2, N-terminal domain",domain,domain,18,323,N-term,True
+RP,"Base, non-ATPase",rpn-2,Q18115,IPR011989,Armadillo-like helical,homologous_superfamily,homologous superfamily,324,765,ARM helical,True
+RP,"Base, non-ATPase",rpn-2,Q18115,IPR016024,Armadillo-type fold,homologous_superfamily,collapsed as near-duplicate,360,716,,False
+RP,"Base, non-ATPase",rpn-2,Q18115,IPR002015,Proteasome/cyclosome repeat,repeat,repeat,418,450,PC,True
+RP,"Base, non-ATPase",rpn-2,Q18115,IPR002015,Proteasome/cyclosome repeat,repeat,repeat,489,521,PC,True
+RP,"Base, non-ATPase",rpn-2,Q18115,IPR002015,Proteasome/cyclosome repeat,repeat,repeat,630,663,PC,True
+RP,"Base, non-ATPase",rpn-2,Q18115,IPR040623,"26S proteasome regulatory subunit RPN2, C-terminal",domain,domain,766,934,C-term,True
+RP,Lid,rpn-3,Q04908,IPR050756,COP9 signalosome complex subunit 3,family,family (not drawn),10,495,,False
+RP,Lid,rpn-3,Q04908,IPR057985,"26S proteasome non-ATPase regulatory subunit 3, N-terminal TPR repeats",domain,domain,33,331,TPR,True
+RP,Lid,rpn-3,Q04908,IPR000717,Proteasome component (PCI) domain,domain,domain,254,455,PCI,True
+RP,Lid,rpn-3,Q04908,IPR036390,Winged helix DNA-binding domain superfamily,homologous_superfamily,homologous superfamily,365,419,WH,True
+RP,Lid,rpn-3,Q04908,IPR013586,"26S proteasome non-ATPase regulatory subunit 3, C-terminal",domain,domain,437,503,C-term,True
+RP,Lid,rpn-5,Q19324,IPR040134,26S Proteasome non-ATPase regulatory subunit 12/COP9 signalosome complex subunit 4,family,family (not drawn),38,480,,False
+RP,Lid,rpn-5,Q19324,IPR054559,"PSMD12/CSN4-like, N-terminal",domain,domain,65,284,N-term,True
+RP,Lid,rpn-5,Q19324,IPR000717,Proteasome component (PCI) domain,domain,domain,267,462,PCI,True
+RP,Lid,rpn-5,Q19324,IPR036388,Winged helix-like DNA-binding domain superfamily,homologous_superfamily,homologous superfamily,370,449,WH-like,True
+RP,Lid,rpn-5,Q19324,IPR036390,Winged helix DNA-binding domain superfamily,homologous_superfamily,collapsed as near-duplicate,373,448,,False
+RP,Lid,rpn-5,Q19324,IPR040896,"26S proteasome regulatory subunit RPN5, C-terminal domain",domain,domain,452,481,C-term,True
+RP,Lid,rpn-6.2,P34481,IPR040773,"26S proteasome regulatory subunit Rpn6, N-terminal",domain,domain,17,130,N-term,True
+RP,Lid,rpn-6.2,P34481,IPR050871,26S Proteasome and COP9 Signalosome Components,family,family (not drawn),44,412,,False
+RP,Lid,rpn-6.2,P34481,IPR000717,Proteasome component (PCI) domain,domain,domain,217,401,PCI,True
+RP,Lid,rpn-6.2,P34481,IPR036390,Winged helix DNA-binding domain superfamily,homologous_superfamily,homologous superfamily,310,389,WH,True
+RP,Lid,rpn-8,O61792,IPR000555,JAB1/MPN/MOV34 metalloenzyme domain,domain,domain,38,176,MPN,True
+RP,Lid,rpn-8,O61792,IPR033858,26S Proteasome non-ATPase regulatory subunit 7/8,family,family (not drawn),39,320,,False
+RP,Lid,rpn-8,O61792,IPR037518,MPN domain,domain,collapsed as near-duplicate,41,177,,False
+RP,Lid,rpn-8,O61792,IPR024969,"EIF3F/CSN6-like, C-terminal",domain,domain,199,310,CSN6-like C,True
+RP,AAA+ motor (base ATPase ring),rpt-1,Q18787,IPR012340,"Nucleic acid-binding, OB-fold",homologous_superfamily,homologous superfamily,21,166,OB-fold,True
+RP,AAA+ motor (base ATPase ring),rpt-1,Q18787,IPR050221,26S Proteasome Regulatory ATPase,family,family (not drawn),29,420,,False
+RP,AAA+ motor (base ATPase ring),rpt-1,Q18787,IPR048723,"26S proteasome regulatory subunit 7-like, OB domain",domain,domain,89,156,OB,True
+RP,AAA+ motor (base ATPase ring),rpt-1,Q18787,IPR027417,P-loop containing nucleoside triphosphate hydrolase,homologous_superfamily,homologous superfamily,167,424,P-loop NTPase,True
+RP,AAA+ motor (base ATPase ring),rpt-1,Q18787,IPR003593,AAA+ ATPase domain,domain,domain,210,349,AAA+,True
+RP,AAA+ motor (base ATPase ring),rpt-1,Q18787,IPR003959,"ATPase, AAA-type, core",domain,collapsed as near-duplicate,214,346,,False
+RP,AAA+ motor (base ATPase ring),rpt-1,Q18787,IPR003960,"ATPase, AAA-type, conserved site",conserved_site,conserved site,317,335,,True
+RP,AAA+ motor (base ATPase ring),rpt-1,Q18787,IPR041569,"AAA ATPase, AAA+ lid domain",domain,domain,369,412,AAA-lid,True
+RP,AAA+ motor (base ATPase ring),rpt-2,O16368,IPR050221,26S Proteasome Regulatory ATPase,family,family (not drawn),56,435,,False
+RP,AAA+ motor (base ATPase ring),rpt-2,O16368,IPR012340,"Nucleic acid-binding, OB-fold",homologous_superfamily,collapsed as near-duplicate,110,177,,False
+RP,AAA+ motor (base ATPase ring),rpt-2,O16368,IPR032501,"Proteasomal ATPase, second OB domain",domain,domain,112,166,OB2,True
+RP,AAA+ motor (base ATPase ring),rpt-2,O16368,IPR027417,P-loop containing nucleoside triphosphate hydrolase,homologous_superfamily,homologous superfamily,178,435,P-loop NTPase,True
+RP,AAA+ motor (base ATPase ring),rpt-2,O16368,IPR003593,AAA+ ATPase domain,domain,domain,221,360,AAA+,True
+RP,AAA+ motor (base ATPase ring),rpt-2,O16368,IPR003959,"ATPase, AAA-type, core",domain,collapsed as near-duplicate,225,358,,False
+RP,AAA+ motor (base ATPase ring),rpt-2,O16368,IPR003960,"ATPase, AAA-type, conserved site",conserved_site,conserved site,328,346,,True
+RP,AAA+ motor (base ATPase ring),rpt-2,O16368,IPR041569,"AAA ATPase, AAA+ lid domain",domain,domain,381,424,AAA-lid,True
+RP,AAA+ motor (base ATPase ring),rpt-3,P46502,IPR012340,"Nucleic acid-binding, OB-fold",homologous_superfamily,homologous superfamily,40,150,OB-fold,True
+RP,AAA+ motor (base ATPase ring),rpt-3,P46502,IPR050221,26S Proteasome Regulatory ATPase,family,family (not drawn),42,408,,False
+RP,AAA+ motor (base ATPase ring),rpt-3,P46502,IPR032501,"Proteasomal ATPase, second OB domain",domain,domain,85,140,OB2,True
+RP,AAA+ motor (base ATPase ring),rpt-3,P46502,IPR027417,P-loop containing nucleoside triphosphate hydrolase,homologous_superfamily,homologous superfamily,151,407,P-loop NTPase,True
+RP,AAA+ motor (base ATPase ring),rpt-3,P46502,IPR003593,AAA+ ATPase domain,domain,domain,194,333,AAA+,True
+RP,AAA+ motor (base ATPase ring),rpt-3,P46502,IPR003959,"ATPase, AAA-type, core",domain,collapsed as near-duplicate,198,331,,False
+RP,AAA+ motor (base ATPase ring),rpt-3,P46502,IPR003960,"ATPase, AAA-type, conserved site",conserved_site,conserved site,301,319,,True
+RP,AAA+ motor (base ATPase ring),rpt-3,P46502,IPR041569,"AAA ATPase, AAA+ lid domain",domain,domain,353,397,AAA-lid,True
+RP,AAA+ motor (base ATPase ring),rpt-5,O76371,IPR012340,"Nucleic acid-binding, OB-fold",homologous_superfamily,homologous superfamily,25,165,OB-fold,True
+RP,AAA+ motor (base ATPase ring),rpt-5,O76371,IPR050221,26S Proteasome Regulatory ATPase,family,family (not drawn),32,423,,False
+RP,AAA+ motor (base ATPase ring),rpt-5,O76371,IPR032501,"Proteasomal ATPase, second OB domain",domain,domain,83,156,OB2,True
+RP,AAA+ motor (base ATPase ring),rpt-5,O76371,IPR027417,P-loop containing nucleoside triphosphate hydrolase,homologous_superfamily,homologous superfamily,166,421,P-loop NTPase,True
+RP,AAA+ motor (base ATPase ring),rpt-5,O76371,IPR003593,AAA+ ATPase domain,domain,domain,210,349,AAA+,True
+RP,AAA+ motor (base ATPase ring),rpt-5,O76371,IPR003959,"ATPase, AAA-type, core",domain,collapsed as near-duplicate,214,346,,False
+RP,AAA+ motor (base ATPase ring),rpt-5,O76371,IPR003960,"ATPase, AAA-type, conserved site",conserved_site,conserved site,317,335,,True
+RP,AAA+ motor (base ATPase ring),rpt-5,O76371,IPR041569,"AAA ATPase, AAA+ lid domain",domain,domain,369,412,AAA-lid,True
+RP,AAA+ motor (base ATPase ring),rpt-6,Q9XTT9,IPR012340,"Nucleic acid-binding, OB-fold",homologous_superfamily,homologous superfamily,42,148,OB-fold,True
+RP,AAA+ motor (base ATPase ring),rpt-6,Q9XTT9,IPR050221,26S Proteasome Regulatory ATPase,family,family (not drawn),42,406,,False
+RP,AAA+ motor (base ATPase ring),rpt-6,Q9XTT9,IPR032501,"Proteasomal ATPase, second OB domain",domain,domain,83,138,OB2,True
+RP,AAA+ motor (base ATPase ring),rpt-6,Q9XTT9,IPR027417,P-loop containing nucleoside triphosphate hydrolase,homologous_superfamily,homologous superfamily,149,400,P-loop NTPase,True
+RP,AAA+ motor (base ATPase ring),rpt-6,Q9XTT9,IPR003593,AAA+ ATPase domain,domain,domain,192,331,AAA+,True
+RP,AAA+ motor (base ATPase ring),rpt-6,Q9XTT9,IPR003959,"ATPase, AAA-type, core",domain,collapsed as near-duplicate,196,328,,False
+RP,AAA+ motor (base ATPase ring),rpt-6,Q9XTT9,IPR003960,"ATPase, AAA-type, conserved site",conserved_site,conserved site,299,317,,True
+RP,AAA+ motor (base ATPase ring),rpt-6,Q9XTT9,IPR041569,"AAA ATPase, AAA+ lid domain",domain,domain,352,394,AAA-lid,True
+CP,α-ring,pas-2,Q27488,IPR029055,"Nucleophile aminohydrolases, N-terminal",homologous_superfamily,homologous superfamily,1,231,Ntn-hydrolase,True
+CP,α-ring,pas-2,Q27488,IPR000426,"Proteasome alpha-subunit, N-terminal domain",domain,domain,5,27,α N-term,True
+CP,α-ring,pas-2,Q27488,IPR023332,Proteasome alpha-type subunit,family,family (not drawn),20,228,,False
+CP,α-ring,pas-2,Q27488,IPR001353,"Proteasome, subunit alpha/beta",family,family (not drawn),28,210,,False
+CP,α-ring,pas-5,Q95008,IPR029055,"Nucleophile aminohydrolases, N-terminal",homologous_superfamily,homologous superfamily,5,248,Ntn-hydrolase,True
+CP,α-ring,pas-5,Q95008,IPR000426,"Proteasome alpha-subunit, N-terminal domain",domain,domain,8,30,α N-term,True
+CP,α-ring,pas-5,Q95008,IPR033812,Proteasome subunit alpha 5,family,family (not drawn),8,219,,False
+CP,α-ring,pas-5,Q95008,IPR023332,Proteasome alpha-type subunit,family,family (not drawn),23,245,,False
+CP,α-ring,pas-5,Q95008,IPR001353,"Proteasome, subunit alpha/beta",family,family (not drawn),31,219,,False
+CP,β-ring,pbs-2,O62102,IPR029055,"Nucleophile aminohydrolases, N-terminal",homologous_superfamily,homologous superfamily,20,276,Ntn-hydrolase,True
+CP,β-ring,pbs-2,O62102,IPR023333,Proteasome B-type subunit,family,family (not drawn),36,228,,False
+CP,β-ring,pbs-2,O62102,IPR001353,"Proteasome, subunit alpha/beta",family,family (not drawn),44,224,,False
+CP,β-ring,pbs-2,O62102,IPR016050,"Proteasome beta-type subunit, conserved site",conserved_site,conserved site,50,97,,True
+CP,β-ring,pbs-2,O62102,IPR000243,"Peptidase T1A, proteasome beta-subunit",family,family (not drawn),54,69,,False
+CP,β-ring,pbs-2,O62102,IPR000243,"Peptidase T1A, proteasome beta-subunit",family,family (not drawn),174,185,,False
+CP,β-ring,pbs-2,O62102,IPR000243,"Peptidase T1A, proteasome beta-subunit",family,family (not drawn),185,196,,False
+CP,β-ring,pbs-2,O62102,IPR000243,"Peptidase T1A, proteasome beta-subunit",family,family (not drawn),210,221,,False
+CP,β-ring,pbs-5,Q9XUV0,IPR029055,"Nucleophile aminohydrolases, N-terminal",homologous_superfamily,homologous superfamily,36,277,Ntn-hydrolase,True
+CP,β-ring,pbs-5,Q9XUV0,IPR023333,Proteasome B-type subunit,family,family (not drawn),59,254,,False
+CP,β-ring,pbs-5,Q9XUV0,IPR001353,"Proteasome, subunit alpha/beta",family,family (not drawn),63,250,,False
+CP,β-ring,pbs-5,Q9XUV0,IPR000243,"Peptidase T1A, proteasome beta-subunit",family,family (not drawn),79,94,,False
+CP,β-ring,pbs-5,Q9XUV0,IPR000243,"Peptidase T1A, proteasome beta-subunit",family,family (not drawn),200,211,,False
+CP,β-ring,pbs-5,Q9XUV0,IPR000243,"Peptidase T1A, proteasome beta-subunit",family,family (not drawn),211,222,,False
+CP,β-ring,pbs-5,Q9XUV0,IPR000243,"Peptidase T1A, proteasome beta-subunit",family,family (not drawn),236,247,,False

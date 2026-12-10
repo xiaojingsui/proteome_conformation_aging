@@ -1,0 +1,61 @@
+# TRiC_map_7TTT_q35d9_novelty_paletteF1_yellow.cxc  (palette F1 (yellow), 26 Oct 2026)
+# Q35 day 9 vs WT day 1, coloured by whether the region is also changed in WT day 9
+# PK accessibility: purple = less accessible, #00aeef = more accessible (adj p <= 0.05, >= 2-fold)
+# purple / cyan #00aeef = changed in both WT d9 and Q35 d9 (colour = Q35 direction)
+# red #D7301F (less) / yellow #F0E442 (more) = changed in Q35 d9 only (new)
+close session
+open 7TTT
+hide
+show cartoons
+surface #1
+hide pseudobonds
+lighting flat
+lighting soft
+set bgColor white
+# --- Colour subunits (7TTT auth chains) ---
+color #1/G #808080
+# Alpha (CCT1)
+color #1/E #66BB6A
+# Beta (CCT2)
+color #1/H #DB7093
+# Gamma (CCT3)
+color #1/F #EEDD82
+# Delta (CCT4)
+color #1/D #E2725B
+# Epsilon (CCT5)
+color #1/I #FCCDE5
+# Zeta (CCT6)
+color #1/C #4682B4
+# Eta (CCT7)
+color #1/B #9370DB
+# Theta (CCT8)
+color #1/A black
+# Tubulin substrate
+# --- Base transparency ---
+transparency #1 85 target cs
+select clear
+# --- View ---
+view matrix camera 0.21084,-0.97645,0.045688,194.25,0.97314,0.20525,-0.10423,131.81,0.092401,0.066438,0.9935,545.17
+# --- PK accessibility changes ---
+select #1/G:54-63
+name pk_shared_blue sel
+color pk_shared_blue #00aeef
+transparency pk_shared_blue 0 target cs
+select clear
+select #1/B:243-254,422-429,441-450
+select add #1/D:81-89,248-261,266-275,515-525
+select add #1/E:32-40,264-272,309-322,491-500
+select add #1/G:299-309
+select add #1/I:16-28
+name pk_shared_purple sel
+color pk_shared_purple purple
+transparency pk_shared_purple 0 target cs
+select clear
+select #1/B:74-95,239-242,391-400,521-528
+select add #1/C:160-166,473-481
+select add #1/G:379-390
+select add #1/I:46-55,524-530
+name pk_new_purple sel
+color pk_new_purple #D7301F
+transparency pk_new_purple 0 target cs
+select clear

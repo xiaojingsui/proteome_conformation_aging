@@ -1,0 +1,72 @@
+# ChimeraX Script for _wt_d9
+# --- 1. INITIALIZE & LOAD ---
+close session
+open 6MSE
+hide
+show cartoons
+surface #1
+hide pseudobonds
+lighting flat
+lighting soft
+set bgColor white
+# --- 2. DEFINE FUNCTIONAL MODULES ---
+select /A-F
+color sel #e67e22 target cs
+name atpase_motor sel
+select /U-f
+color sel #7f8c8d target cs
+name lid_subunits sel
+select /g,G,h,H,i,I,j,J,k,K,l,L,m,M
+color sel #66BB6A target cs
+name alpha_ring sel
+select /n,N,o,O,p,P,q,Q,r,R,s,S,t,T
+color sel #f8c291 target cs
+name beta_ring sel
+# Substrate: Atom Ball Representation
+select /u,v
+show sel atoms
+style sel sphere
+color sel red
+# Hides surface fog over the internal substrate
+surface hide /u,v
+transparency /u,v 0 target a
+name substrate sel
+# --- 3. SET BASE TRANSPARENCY ---
+transparency #1 85 target cs
+select clear
+# --- 4. VIEW ANGLE ---
+view matrix camera -0.21081,0.96803,-0.13597,101.93,0.82151,0.10006,-0.56134,-240.11,-0.52979,-0.23003,-0.81634,-443.47
+
+# --- 5. ANNOTATE PK CHANGES (Blue & Purple Groups) ---
+
+# Define BLUE Group
+select #1/f:10-18
+name my_blue_regions sel
+color my_blue_regions #00aeef
+transparency my_blue_regions 0 target cs
+select clear
+
+# Define RED Group
+select #1/B:142-155,5-11
+select add #1/F:36-42,365-371
+select add #1/D:71-80,71-81,343-351
+select add #1/V:10-16
+select add #1/U:924-930,890-898
+select add #1/A:387-398
+select add #1/h:42-64
+select add #1/H:42-64
+select add #1/k:197-203
+select add #1/K:197-203
+select add #1/e:27-31
+select add #1/C:114-125
+select add #1/r:105-116
+select add #1/R:105-116
+select add #1/Z:268-279
+select add #1/o:262-277
+select add #1/O:262-277
+select add #1/W:16-22
+select add #1/f:902-907,84-94,63-72,479-485
+name my_red_regions sel
+color my_red_regions purple
+transparency my_red_regions 0 target cs
+select clear

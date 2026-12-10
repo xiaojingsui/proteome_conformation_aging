@@ -1,0 +1,8 @@
+hsp1648_peptide,hsp1648_seq,sip1_span,sip1_seq,myo_ts_15C,myo_ts_25C,sip1_residues,resolved_long_chain_18_152,resolved_short_chain_45_141,shown_on_structure
+6-14,SPFSDSNVL,5-15,CPYTGRPTGLF,protected,protected,11,0,0,no (SIP-1 residues 1-17 unresolved)
+25-31,VQFPYWR,21-28,MMPYWAQR,protected,not significant,8,8,0,yes
+43-53,NIGEIVNDESK,42-52,QLNEVENTAQK,protected,protected,11,11,8,yes
+62-69,HFKPEDLK,61-68,AFKPEELK,protected,protected,8,8,8,yes
+79-85,IEGIQEK,78-84,IEGHHEV,exposed,not significant,7,7,7,yes
+121-128,LQIEAPKK,120-127,MTIDAPKT,exposed,not significant,8,8,8,yes
+133-142,RSIPINFVAK,134-143,RALPIHTSAG,protected,not significant,10,10,8,yes

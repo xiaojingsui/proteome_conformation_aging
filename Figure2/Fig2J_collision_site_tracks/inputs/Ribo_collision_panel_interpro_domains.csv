@@ -1,0 +1,21 @@
+worm_gene,universal_name,rank,tier,ipr,name,type,start,end
+rack-1,RACK1,1,repeat,IPR001680,WD40 repeat,repeat,5,55
+rack-1,RACK1,1,repeat,IPR001680,WD40 repeat,repeat,58,139
+rack-1,RACK1,1,repeat,IPR001680,WD40 repeat,repeat,141,185
+rack-1,RACK1,1,repeat,IPR001680,WD40 repeat,repeat,187,266
+rack-1,RACK1,1,repeat,IPR001680,WD40 repeat,repeat,279,318
+rps-20,uS10,2,domain,IPR027486,Small ribosomal subunit protein uS10 domain,domain,20,114
+rps-10,eS10,3,domain,IPR005326,"Plectin/eS10, N-terminal",domain,3,95
+rps-3,uS3,4,domain,IPR004044,"K Homology domain, type 2",domain,22,96
+rps-3,uS3,4,domain,IPR001351,"Small ribosomal subunit protein uS3, C-terminal",domain,108,190
+rps-1,eS1,5,family,IPR027500,"Small ribosomal subunit protein eS1, eukaryota",family,1,257
+rps-9,uS4,6,domain,IPR001912,"Small ribosomal subunit protein uS4, N-terminal",domain,3,106
+rps-9,uS4,6,domain,IPR002942,RNA-binding S4 domain,domain,107,150
+rps-4,eS4,7,domain,IPR013843,"Small ribosomal subunit protein eS4, N-terminal",domain,2,38
+rps-4,eS4,7,domain,IPR013845,"Small ribosomal subunit protein eS4, central region",domain,94,168
+rps-4,eS4,7,domain,IPR041982,"Small ribosomal subunit protein eS4, KOW domain",domain,174,228
+rps-27,eS27,8,homologous_superfamily,IPR023407,"Small ribosomal subunit protein eS27, zinc-binding domain superfamily",homologous_superfamily,1,83
+rps-26,eS26,9,homologous_superfamily,IPR038551,Ribosomal protein eS26 superfamily,homologous_superfamily,1,114
+rps-14,uS11,10,homologous_superfamily,IPR036967,Small ribosomal subunit protein uS11 superfamily,homologous_superfamily,1,152
+rps-7,eS7,11,family,IPR000554,Small ribosomal subunit protein eS7,family,7,190
+rpl-7A,eL8,12,domain,IPR004038,Ribosomal protein eL8/eL30/eS12/Gadd45,domain,126,215

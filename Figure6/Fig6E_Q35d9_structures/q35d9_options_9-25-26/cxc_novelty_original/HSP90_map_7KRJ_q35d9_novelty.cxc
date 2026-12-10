@@ -1,0 +1,47 @@
+# HSP90_map_7KRJ_q35d9_novelty.cxc
+# Q35 day 9 vs WT day 1, coloured by whether the region is also changed in WT day 9
+# PK accessibility: purple = less accessible, #00aeef = more accessible (adj p <= 0.05, >= 2-fold)
+# pale purple/blue (#d9bcdd/#a8def3) = changed in both WT d9 and Q35 d9 (colour = Q35 direction)
+# saturated purple/#00aeef = changed in Q35 d9 only (new); beige #d8cba8 = changed in WT d9 only
+close session
+open 7KRJ
+hide
+show cartoons
+surface #1
+hide pseudobonds
+lighting flat
+lighting soft
+set bgColor white
+# --- Tint each chain (surface) ---
+color #1/A #80B1D3 target s
+color #1/B #BEBADA target s
+color #1/C #8DD3C7 target s
+color #1/D #FDB462 target s
+# --- Base transparency ---
+transparency #1 85 target cs
+select clear
+# --- View ---
+view matrix camera 0.15249,-0.98687,0.05318,150.84,-0.88751,-0.16041,-0.43196,-15.02,0.43482,0.018672,-0.90032,-178.31
+# --- PK accessibility changes ---
+select #1/A:175-182
+select add #1/B:175-182
+name pk_lost sel
+color pk_lost #d8cba8
+transparency pk_lost 0 target cs
+select clear
+select #1/A:88-100,621-631,694-729
+select add #1/B:88-100,621-631,694-729
+name pk_shared_purple sel
+color pk_shared_purple #d9bcdd
+transparency pk_shared_purple 0 target cs
+select clear
+select #1/A:61-74,458-465,730-732
+select add #1/B:61-74,458-465,730-732
+select add #1/C:2-11,73-80
+name pk_new_purple sel
+color pk_new_purple purple
+transparency pk_new_purple 0 target cs
+select clear
+# --- labels on Q35-new segments visible in this view (move/resize as needed) ---
+label #1/A:67 residues text "DAF-21 49–62, NTD, HSP70" height 3 color black bgColor #ffffffcc
+label #1/A:461 residues text "DAF-21 429–436, MD" height 3 color black bgColor #ffffffcc

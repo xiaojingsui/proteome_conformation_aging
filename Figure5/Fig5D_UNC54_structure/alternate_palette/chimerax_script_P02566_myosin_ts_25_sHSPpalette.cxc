@@ -1,0 +1,29 @@
+open "/Users/xiaojingsui/OneDrive - Northwestern University/Postdoc_Northwestern/Collaborate with Miguel/lip_profiling/resource/UP000001940_6239_CAEEL_v4/AF-P02566-F1-model_v4.pdb"
+setattr g display false
+cartoon
+color #C8C8C8
+transparency 0.1 cartoon
+hide atoms
+surface probeRadius 5.0
+color white surface
+transparency /A 80
+show :387
+style :387 sphere
+color /A:387 #00AEEF
+show :220
+style :220 sphere
+color /A:220 #00AEEF
+show :578
+style :578 sphere
+color /A:578 #00AEEF
+show :220
+style :220 sphere
+color /A:220 #00AEEF
+show :190
+style :190 sphere
+color /A:190 #00AEEF
+view
+turn x 105
+turn y -30
+turn z -80
+save "/Users/xiaojingsui/OneDrive - Northwestern University/Postdoc_Northwestern/Collaborate with Miguel/summary/structure/myosin_ts_25/chimerax_P02566_unc-54_sig_pk_25_residue_depth_sHSPpalette.png" format png width 4000 height 3000 transparentBackground true

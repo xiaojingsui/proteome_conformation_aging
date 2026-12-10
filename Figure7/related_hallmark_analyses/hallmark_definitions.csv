@@ -1,0 +1,14 @@
+hallmark,GO_terms,GO_names,n_genes_genome
+Genomic instability,GO:0006281;GO:0006974,DNA repair;DNA damage response,236
+Telomere attrition,GO:0032200;GO:0000723,telomere organization;telomere maintenance,25
+Epigenetic alterations,GO:0006325;GO:0040029,chromatin organization;epigenetic regulation of gene expression,275
+Loss of proteostasis,__PN__,curated PN list,1870
+Disabled macroautophagy,GO:0006914,autophagy,95
+Deregulated nutrient sensing,GO:0008286;GO:0031929;GO:0031667,insulin receptor signaling pathway;TOR signaling;response to nutrient levels,110
+Mitochondrial dysfunction,GO:0007005;GO:0045333;GO:0006119,mitochondrion organization;cellular respiration;oxidative phosphorylation,207
+Cellular senescence,GO:0090398;GO:0090399;GO:0090400,cellular senescence;replicative senescence;stress-induced premature senescence,0
+Stem cell exhaustion,GO:0019827;GO:0048863;GO:0030718;GO:0072089,stem cell population maintenance;stem cell differentiation;germ-line stem cell population maintenance;stem cell proliferation,5
+Altered intercellular communication,GO:0007267,cell-cell signaling,233
+Chronic inflammation,GO:0045087;GO:0006954,innate immune response;inflammatory response,341
+Dysbiosis,GO:0009617,response to bacterium,228
+Loss of proteostasis (GO-based),GO:0006457;GO:0006511;GO:0006986;GO:0016236,protein folding;ubiquitin-dependent protein catabolic process;response to unfolded protein;macroautophagy,593

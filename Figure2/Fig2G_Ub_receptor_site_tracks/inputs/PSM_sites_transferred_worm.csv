@@ -1,0 +1,423 @@
+source_subunit,source_residue,source_aa,target_subunit,target_residue,target_aa,identical_aa,site_class
+Rpn1,461,P,rpn-1,449.0,P,True,Rpn1 T1 ubiquitin-docking site
+Rpn1,462,A,rpn-1,450.0,A,True,Rpn1 T1 ubiquitin-docking site
+Rpn1,463,L,rpn-1,451.0,S,False,Rpn1 T1 ubiquitin-docking site
+Rpn1,458,E,rpn-1,446.0,A,False,Rpn1 T1 ubiquitin-docking site
+Rpn1,457,N,rpn-1,445.0,D,False,Rpn1 T1 ubiquitin-docking site
+Rpn1,459,C,rpn-1,447.0,C,True,Rpn1 T1 ubiquitin-docking site
+Rpn1,306,E,rpn-1,293.0,D,False,Rpn1 T1 ubiquitin-docking site
+Rpn1,315,E,rpn-1,301.0,D,False,Rpn1 T1 ubiquitin-docking site
+Rpn1,310,D,rpn-1,296.0,G,False,Rpn1 T1 ubiquitin-docking site
+Rpn1,311,V,rpn-1,297.0,S,False,Rpn1 T1 ubiquitin-docking site
+Rpt5,60,L,rpt-5,53.0,Q,False,Rpt5 N-domain ubiquitin contact
+Rpt5,56,K,rpt-5,49.0,R,False,Rpt5 N-domain ubiquitin contact
+Rpt5,59,V,rpt-5,52.0,V,True,Rpt5 N-domain ubiquitin contact
+Rpt5,57,S,rpt-5,50.0,S,True,Rpt5 N-domain ubiquitin contact
+Rpt5,74,K,rpt-5,67.0,K,True,Rpt5 N-domain ubiquitin contact
+Rpn10,211,S,rpn-10,216.0,E,False,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,212,A,rpn-10,217.0,N,False,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,213,D,rpn-10,218.0,D,True,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,214,P,rpn-10,219.0,P,True,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,215,E,rpn-10,220.0,D,False,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,216,L,rpn-10,221.0,L,True,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,217,A,rpn-10,222.0,A,True,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,218,L,rpn-10,223.0,L,True,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,219,A,rpn-10,224.0,A,True,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,220,L,rpn-10,225.0,L,True,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,221,R,rpn-10,226.0,R,True,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,222,V,rpn-10,227.0,V,True,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,223,S,rpn-10,228.0,S,True,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,224,M,rpn-10,229.0,M,True,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,225,E,rpn-10,230.0,E,True,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,226,E,rpn-10,231.0,E,True,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,227,Q,rpn-10,232.0,E,False,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,228,R,rpn-10,233.0,R,True,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,229,Q,rpn-10,234.0,A,False,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,230,R,rpn-10,235.0,R,True,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,282,T,rpn-10,273.0,T,True,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,283,E,rpn-10,274.0,E,True,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,284,E,rpn-10,275.0,E,True,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,285,E,rpn-10,276.0,Q,False,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,286,Q,rpn-10,277.0,Q,True,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,287,I,rpn-10,278.0,L,False,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,288,A,rpn-10,279.0,E,False,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,289,Y,rpn-10,280.0,W,False,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,290,A,rpn-10,281.0,A,True,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,291,M,rpn-10,282.0,L,False,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,292,Q,rpn-10,283.0,R,False,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,293,M,rpn-10,284.0,L,False,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,294,S,rpn-10,285.0,S,True,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,295,L,rpn-10,286.0,M,False,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,296,Q,rpn-10,287.0,Q,True,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,297,G,rpn-10,291.0,P,False,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,298,A,rpn-10,292.0,A,True,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,299,E,rpn-10,293.0,E,True,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,300,F,rpn-10,294.0,Q,False,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn10,301,G,rpn-10,295.0,P,False,Rpn10 UIM (ubiquitin-interacting motif)
+Rpn13,76,F,rpn-13,77.0,F,True,Rpn13 Pru ubiquitin-binding surface
+Rpn13,131,P,rpn-13,131.0,P,True,Rpn13 Pru ubiquitin-binding surface
+Rpn13,77,P,rpn-13,78.0,P,True,Rpn13 Pru ubiquitin-binding surface
+Rpn13,20,N,rpn-13,15.0,S,False,Rpn13 Pru ubiquitin-binding surface
+Rpn13,53,D,rpn-13,54.0,N,False,Rpn13 Pru ubiquitin-binding surface
+Rpn13,52,T,rpn-13,53.0,S,False,Rpn13 Pru ubiquitin-binding surface
+Rpn13,50,Q,rpn-13,51.0,K,False,Rpn13 Pru ubiquitin-binding surface
+Rpn13,54,D,rpn-13,55.0,D,True,Rpn13 Pru ubiquitin-binding surface
+Rpn13,56,L,rpn-13,57.0,L,True,Rpn13 Pru ubiquitin-binding surface
+Rpn13,74,I,rpn-13,75.0,I,True,Rpn13 Pru ubiquitin-binding surface
+Rpn13,58,H,rpn-13,59.0,H,True,Rpn13 Pru ubiquitin-binding surface
+Rpn13,98,F,rpn-13,99.0,F,True,Rpn13 Pru ubiquitin-binding surface
+Rpn13,103,K,rpn-13,104.0,M,False,Rpn13 Pru ubiquitin-binding surface
+Rpn13,73,L,rpn-13,74.0,L,True,Rpn13 Pru ubiquitin-binding surface
+Rpn13,79,D,rpn-13,80.0,D,True,Rpn13 Pru ubiquitin-binding surface
+Rpn13,75,I,rpn-13,76.0,I,True,Rpn13 Pru ubiquitin-binding surface
+Rpn13,72,D,rpn-13,73.0,D,True,Rpn13 Pru ubiquitin-binding surface
+Rpn13,68,N,rpn-13,69.0,A,False,Rpn13 Pru ubiquitin-binding surface
+Rpn13,69,V,rpn-13,70.0,V,True,Rpn13 Pru ubiquitin-binding surface
+Rpn13,48,Y,rpn-13,49.0,F,False,Rpn13 Pru ubiquitin-binding surface
+Rpn13,22,Y,rpn-13,17.0,H,False,Rpn13 Pru ubiquitin-binding surface
+Rpn13,62,K,rpn-13,63.0,K,True,Rpn13 Pru ubiquitin-binding surface
+Rpn13,78,D,rpn-13,79.0,D,True,Rpn13 Pru ubiquitin-binding surface
+Rpn13,55,S,rpn-13,56.0,M,False,Rpn13 Pru ubiquitin-binding surface
+Rpn13,112,P,rpn-13,112.0,S,False,Rpn13 Pru - Rpn2 docking surface
+Rpn13,27,R,rpn-13,22.0,K,False,Rpn13 Pru - Rpn2 docking surface
+Rpn13,110,Q,rpn-13,110.0,Q,True,Rpn13 Pru - Rpn2 docking surface
+Rpn13,44,K,rpn-13,45.0,K,True,Rpn13 Pru - Rpn2 docking surface
+Rpn13,64,R,rpn-13,65.0,R,True,Rpn13 Pru - Rpn2 docking surface
+Rpn13,111,E,rpn-13,111.0,D,False,Rpn13 Pru - Rpn2 docking surface
+Rpn13,108,W,rpn-13,108.0,W,True,Rpn13 Pru - Rpn2 docking surface
+Rpn13,92,R,rpn-13,93.0,K,False,Rpn13 Pru - Rpn2 docking surface
+Rpn13,109,M,rpn-13,109.0,I,False,Rpn13 Pru - Rpn2 docking surface
+Rpn13,40,P,rpn-13,41.0,A,False,Rpn13 Pru - Rpn2 docking surface
+Rpn13,42,K,rpn-13,43.0,P,False,Rpn13 Pru - Rpn2 docking surface
+Rpn13,41,D,rpn-13,42.0,E,False,Rpn13 Pru - Rpn2 docking surface
+Rpn13,90,S,rpn-13,91.0,D,False,Rpn13 Pru - Rpn2 docking surface
+Rpn13,91,G,rpn-13,92.0,G,True,Rpn13 Pru - Rpn2 docking surface
+Rpn13,88,C,rpn-13,89.0,C,True,Rpn13 Pru - Rpn2 docking surface
+Rpn13,31,M,rpn-13,26.0,S,False,Rpn13 Pru - Rpn2 docking surface
+Rpn13,93,V,rpn-13,94.0,V,True,Rpn13 Pru - Rpn2 docking surface
+Rpn13,39,T,rpn-13,40.0,V,False,Rpn13 Pru - Rpn2 docking surface
+Rpn13,38,V,rpn-13,39.0,V,True,Rpn13 Pru - Rpn2 docking surface
+Rpn13,37,T,rpn-13,35.0,T,True,Rpn13 Pru - Rpn2 docking surface
+Rpn13,36,T,rpn-13,34.0,D,False,Rpn13 Pru - Rpn2 docking surface
+Rpn13,87,Q,rpn-13,88.0,G,False,Rpn13 Pru - Rpn2 docking surface
+Rpn13,85,V,rpn-13,86.0,V,True,Rpn13 Pru - Rpn2 docking surface
+Rpn13,106,F,rpn-13,,,False,Rpn13 Pru - Rpn2 docking surface
+Rpn13,89,P,rpn-13,90.0,P,True,Rpn13 Pru - Rpn2 docking surface
+Rpn13,33,L,rpn-13,28.0,L,True,Rpn13 Pru - Rpn2 docking surface
+Rpn13,95,V,rpn-13,96.0,M,False,Rpn13 Pru - Rpn2 docking surface
+Rpn13,104,R,rpn-13,105.0,K,False,Rpn13 Pru - Rpn2 docking surface
+Rpn13,97,K,rpn-13,98.0,K,True,Rpn13 Pru - Rpn2 docking surface
+Rpn11,121,W,rpn-11,123.0,W,True,translocation channel / substrate contact
+Rpn11,123,S,rpn-11,125.0,S,True,translocation channel / substrate contact
+Rpn11,124,G,rpn-11,126.0,G,True,translocation channel / substrate contact
+Rpn11,128,N,rpn-11,130.0,N,True,translocation channel / substrate contact
+Rpt1,91,Q,rpt-1,93.0,Q,True,translocation channel / substrate contact
+Rpt1,92,P,rpt-1,94.0,P,True,translocation channel / substrate contact
+Rpt1,95,V,rpt-1,97.0,V,True,translocation channel / substrate contact
+Rpt1,97,R,rpt-1,99.0,R,True,translocation channel / substrate contact
+Rpt1,118,F,rpt-1,120.0,F,True,translocation channel / substrate contact
+Rpt1,144,R,rpt-1,146.0,R,True,translocation channel / substrate contact
+Rpt1,145,N,rpt-1,147.0,N,True,translocation channel / substrate contact
+Rpt1,248,K,rpt-1,250.0,K,True,translocation channel / substrate contact
+Rpt1,249,Y,rpt-1,251.0,Y,True,translocation channel / substrate contact
+Rpt1,250,V,rpt-1,252.0,V,True,translocation channel / substrate contact
+Rpt2,127,V,rpt-2,130.0,V,True,translocation channel / substrate contact
+Rpt2,155,K,rpt-2,158.0,K,True,translocation channel / substrate contact
+Rpt2,258,K,rpt-2,261.0,K,True,translocation channel / substrate contact
+Rpt2,259,Y,rpt-2,262.0,Y,True,translocation channel / substrate contact
+Rpt2,260,L,rpt-2,263.0,L,True,translocation channel / substrate contact
+Rpt2,299,S,rpt-2,302.0,S,True,translocation channel / substrate contact
+Rpt2,300,G,rpt-2,303.0,G,True,translocation channel / substrate contact
+Rpt2,301,G,rpt-2,304.0,G,True,translocation channel / substrate contact
+Rpt2,302,E,rpt-2,305.0,E,True,translocation channel / substrate contact
+Rpt2,304,E,rpt-2,307.0,E,True,translocation channel / substrate contact
+Rpt3,238,K,rpt-3,234.0,K,True,translocation channel / substrate contact
+Rpt3,239,Y,rpt-3,235.0,Y,True,translocation channel / substrate contact
+Rpt3,240,L,rpt-3,236.0,L,True,translocation channel / substrate contact
+Rpt3,279,T,rpt-3,275.0,T,True,translocation channel / substrate contact
+Rpt3,280,G,rpt-3,276.0,G,True,translocation channel / substrate contact
+Rpt3,281,A,rpt-3,277.0,A,True,translocation channel / substrate contact
+Rpt4,206,K,rpt-4,223.0,K,True,translocation channel / substrate contact
+Rpt4,207,Y,rpt-4,224.0,Y,True,translocation channel / substrate contact
+Rpt4,208,I,rpt-4,225.0,I,True,translocation channel / substrate contact
+Rpt4,248,S,rpt-4,265.0,S,True,translocation channel / substrate contact
+Rpt4,252,E,rpt-4,269.0,E,True,translocation channel / substrate contact
+Rpt5,259,M,rpt-5,250.0,M,True,translocation channel / substrate contact
+Rpt5,260,F,rpt-5,251.0,F,True,translocation channel / substrate contact
+Rpt5,261,I,rpt-5,252.0,I,True,translocation channel / substrate contact
+Rpt5,300,K,rpt-5,291.0,K,True,translocation channel / substrate contact
+Rpt5,301,A,rpt-5,292.0,A,True,translocation channel / substrate contact
+Rpt6,222,K,rpt-6,232.0,K,True,translocation channel / substrate contact
+Rpt6,223,F,rpt-6,233.0,F,True,translocation channel / substrate contact
+Rpt6,224,I,rpt-6,234.0,I,True,translocation channel / substrate contact
+Rpt6,263,S,rpt-6,273.0,S,True,translocation channel / substrate contact
+a1,12,H,pas-1,12.0,H,True,translocation channel / substrate contact
+a2,8,F,pas-2,7.0,F,True,translocation channel / substrate contact
+a7,10,L,pas-7,10.0,L,True,translocation channel / substrate contact
+Rpt2,343,R,rpt-2,346.0,R,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt1,219,G,rpt-1,221.0,G,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt2,346,R,rpt-2,349.0,R,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt1,218,P,rpt-1,220.0,P,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt1,223,T,rpt-1,225.0,T,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt2,317,D,rpt-2,320.0,D,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt1,222,K,rpt-1,224.0,K,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt1,220,T,rpt-1,222.0,T,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt1,221,G,rpt-1,223.0,G,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt1,217,P,rpt-1,219.0,P,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt1,224,L,rpt-1,226.0,L,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt1,383,A,rpt-1,385.0,A,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt1,386,R,rpt-1,388.0,R,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt1,358,H,rpt-1,360.0,H,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt1,382,G,rpt-1,384.0,G,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt1,354,I,rpt-1,356.0,I,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt1,176,D,rpt-1,178.0,D,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt1,178,G,rpt-1,180.0,G,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt1,177,V,rpt-1,179.0,V,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt1,180,C,rpt-1,182.0,C,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt2,229,G,rpt-2,232.0,G,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt2,232,K,rpt-2,235.0,K,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt2,233,T,rpt-2,236.0,T,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt6,307,R,rpt-6,317.0,R,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt6,310,R,rpt-6,320.0,R,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt2,227,P,rpt-2,230.0,C,False,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt2,228,P,rpt-2,231.0,P,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt2,332,N,rpt-2,335.0,N,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt2,231,G,rpt-2,234.0,G,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt2,230,T,rpt-2,233.0,T,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt2,234,L,rpt-2,237.0,L,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt2,393,A,rpt-2,396.0,A,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt2,396,K,rpt-2,399.0,K,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt2,392,G,rpt-2,395.0,G,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt2,368,H,rpt-2,371.0,H,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt2,188,G,rpt-2,191.0,G,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt2,364,I,rpt-2,367.0,I,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt2,187,I,rpt-2,190.0,V,False,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt2,190,L,rpt-2,193.0,L,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt2,186,D,rpt-2,189.0,D,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt6,196,K,rpt-6,206.0,K,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt6,195,G,rpt-6,205.0,G,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt6,194,T,rpt-6,204.0,T,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt6,193,G,rpt-6,203.0,G,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt6,197,T,rpt-6,207.0,T,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt6,192,P,rpt-6,202.0,P,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt6,198,L,rpt-6,208.0,L,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt6,360,K,rpt-6,370.0,K,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt6,356,G,rpt-6,366.0,G,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt6,357,A,rpt-6,367.0,A,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt6,152,G,rpt-6,162.0,G,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt6,328,I,rpt-6,338.0,I,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt6,154,L,rpt-6,164.0,L,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt6,151,I,rpt-6,161.0,V,False,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt6,150,M,rpt-6,160.0,M,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt3,212,K,rpt-3,208.0,K,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt3,208,P,rpt-3,204.0,P,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt3,209,G,rpt-3,205.0,G,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt4,291,R,rpt-4,308.0,R,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt4,294,R,rpt-4,311.0,R,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt3,213,T,rpt-3,209.0,T,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt3,211,G,rpt-3,207.0,G,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt3,210,C,rpt-3,206.0,C,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt3,207,P,rpt-3,203.0,P,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt3,214,M,rpt-3,210.0,M,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt4,265,D,rpt-4,282.0,D,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt3,373,A,rpt-3,369.0,A,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt3,372,G,rpt-3,368.0,G,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt3,376,N,rpt-3,372.0,N,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt3,348,I,rpt-3,344.0,V,False,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt3,166,D,rpt-3,162.0,D,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt3,168,G,rpt-3,164.0,G,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt3,344,I,rpt-3,340.0,V,False,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt3,167,I,rpt-3,163.0,I,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt3,170,M,rpt-3,166.0,L,False,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt5,347,R,rpt-5,338.0,R,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt4,176,P,rpt-4,193.0,P,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt4,280,N,rpt-4,297.0,N,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt4,177,G,rpt-4,194.0,G,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt4,180,K,rpt-4,197.0,K,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt5,344,R,rpt-5,335.0,R,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt4,234,E,rpt-4,251.0,E,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt4,181,T,rpt-4,198.0,T,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt4,178,T,rpt-4,195.0,T,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt4,179,G,rpt-4,196.0,G,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt4,182,L,rpt-4,199.0,L,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt5,318,D,rpt-5,309.0,D,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt4,341,A,rpt-4,358.0,A,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt4,340,G,rpt-4,357.0,A,False,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt4,316,H,rpt-4,333.0,H,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt4,312,I,rpt-4,329.0,I,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt4,135,I,rpt-4,152.0,V,False,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt4,136,G,rpt-4,153.0,G,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt4,138,L,rpt-4,155.0,L,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt4,134,E,rpt-4,151.0,D,False,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt5,229,P,rpt-5,220.0,P,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt5,233,K,rpt-5,224.0,K,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt5,234,T,rpt-5,225.0,T,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt1,333,R,rpt-1,335.0,R,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt1,336,R,rpt-1,338.0,R,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt5,232,G,rpt-5,223.0,G,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt5,230,G,rpt-5,221.0,G,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt5,231,T,rpt-5,222.0,T,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt5,235,L,rpt-5,226.0,M,False,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt5,394,A,rpt-5,385.0,A,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt5,393,G,rpt-5,384.0,G,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt5,238,R,rpt-5,229.0,R,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt5,397,K,rpt-5,388.0,K,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt5,369,H,rpt-5,360.0,H,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt5,365,I,rpt-5,356.0,I,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt5,187,D,rpt-5,178.0,D,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt5,189,G,rpt-5,180.0,G,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt5,188,I,rpt-5,179.0,I,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt5,191,L,rpt-5,182.0,C,False,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt5,287,E,rpt-5,278.0,E,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpt5,286,D,rpt-5,277.0,D,True,Rpt nucleotide pocket (ATP/ADP/Mg)
+Rpn11,115,H,rpn-11,117.0,H,True,Rpn11 catalytic Zn site
+Rpn11,113,H,rpn-11,115.0,H,True,Rpn11 catalytic Zn site
+Rpn11,126,D,rpn-11,128.0,D,True,Rpn11 catalytic Zn site
+Rpn11,52,E,rpn-11,54.0,E,True,Rpn11 catalytic Zn site
+b1,35,T,pbs-1,27.0,T,True,20S beta catalytic Thr1 pocket
+b1,36,T,pbs-1,28.0,T,True,20S beta catalytic Thr1 pocket
+b1,37,I,pbs-1,29.0,L,False,20S beta catalytic Thr1 pocket
+b1,51,D,pbs-1,43.0,D,True,20S beta catalytic Thr1 pocket
+b1,52,S,pbs-1,44.0,S,True,20S beta catalytic Thr1 pocket
+b1,53,R,pbs-1,45.0,R,True,20S beta catalytic Thr1 pocket
+b1,54,T,pbs-1,46.0,T,True,20S beta catalytic Thr1 pocket
+b1,55,T,pbs-1,47.0,S,False,20S beta catalytic Thr1 pocket
+b1,65,T,pbs-1,57.0,T,True,20S beta catalytic Thr1 pocket
+b1,67,K,pbs-1,59.0,K,True,20S beta catalytic Thr1 pocket
+b1,79,R,pbs-1,71.0,R,True,20S beta catalytic Thr1 pocket
+b1,80,S,pbs-1,72.0,S,True,20S beta catalytic Thr1 pocket
+b1,81,G,pbs-1,73.0,G,True,20S beta catalytic Thr1 pocket
+b1,163,G,pbs-1,155.0,G,True,20S beta catalytic Thr1 pocket
+b1,164,S,pbs-1,156.0,S,True,20S beta catalytic Thr1 pocket
+b1,165,G,pbs-1,157.0,G,True,20S beta catalytic Thr1 pocket
+b1,201,D,pbs-1,193.0,D,True,20S beta catalytic Thr1 pocket
+b1,203,S,pbs-1,195.0,S,True,20S beta catalytic Thr1 pocket
+b1,204,S,pbs-1,196.0,S,True,20S beta catalytic Thr1 pocket
+b1,205,G,pbs-1,197.0,G,True,20S beta catalytic Thr1 pocket
+b2,44,T,pbs-2,47.0,T,True,20S beta catalytic Thr1 pocket
+b2,45,T,pbs-2,48.0,T,True,20S beta catalytic Thr1 pocket
+b2,46,I,pbs-2,49.0,I,True,20S beta catalytic Thr1 pocket
+b2,60,D,pbs-2,63.0,D,True,20S beta catalytic Thr1 pocket
+b2,61,T,pbs-2,64.0,S,False,20S beta catalytic Thr1 pocket
+b2,62,R,pbs-2,65.0,R,True,20S beta catalytic Thr1 pocket
+b2,63,A,pbs-2,66.0,A,True,20S beta catalytic Thr1 pocket
+b2,64,T,pbs-2,67.0,T,True,20S beta catalytic Thr1 pocket
+b2,76,K,pbs-2,79.0,K,True,20S beta catalytic Thr1 pocket
+b2,88,G,pbs-2,91.0,G,True,20S beta catalytic Thr1 pocket
+b2,89,A,pbs-2,92.0,A,True,20S beta catalytic Thr1 pocket
+b2,90,G,pbs-2,93.0,G,True,20S beta catalytic Thr1 pocket
+b2,91,T,pbs-2,94.0,T,True,20S beta catalytic Thr1 pocket
+b2,92,A,pbs-2,95.0,A,True,20S beta catalytic Thr1 pocket
+b2,170,M,pbs-2,173.0,Q,False,20S beta catalytic Thr1 pocket
+b2,171,G,pbs-2,174.0,G,True,20S beta catalytic Thr1 pocket
+b2,172,S,pbs-2,175.0,S,True,20S beta catalytic Thr1 pocket
+b2,173,G,pbs-2,176.0,G,True,20S beta catalytic Thr1 pocket
+b2,209,D,pbs-2,212.0,D,True,20S beta catalytic Thr1 pocket
+b2,211,G,pbs-2,214.0,A,False,20S beta catalytic Thr1 pocket
+b2,212,S,pbs-2,215.0,S,True,20S beta catalytic Thr1 pocket
+b5,60,T,pbs-5,65.0,T,True,20S beta catalytic Thr1 pocket
+b5,61,T,pbs-5,66.0,T,True,20S beta catalytic Thr1 pocket
+b5,62,T,pbs-5,67.0,T,True,20S beta catalytic Thr1 pocket
+b5,76,D,pbs-5,88.0,D,True,20S beta catalytic Thr1 pocket
+b5,77,S,pbs-5,89.0,S,True,20S beta catalytic Thr1 pocket
+b5,78,R,pbs-5,90.0,R,True,20S beta catalytic Thr1 pocket
+b5,79,A,pbs-5,91.0,A,True,20S beta catalytic Thr1 pocket
+b5,80,T,pbs-5,92.0,S,False,20S beta catalytic Thr1 pocket
+b5,92,K,pbs-5,104.0,K,True,20S beta catalytic Thr1 pocket
+b5,104,M,pbs-5,116.0,M,True,20S beta catalytic Thr1 pocket
+b5,105,A,pbs-5,117.0,A,True,20S beta catalytic Thr1 pocket
+b5,106,G,pbs-5,118.0,G,True,20S beta catalytic Thr1 pocket
+b5,107,G,pbs-5,119.0,G,True,20S beta catalytic Thr1 pocket
+b5,108,A,pbs-5,120.0,A,True,20S beta catalytic Thr1 pocket
+b5,187,V,pbs-5,199.0,V,True,20S beta catalytic Thr1 pocket
+b5,188,G,pbs-5,200.0,G,True,20S beta catalytic Thr1 pocket
+b5,189,S,pbs-5,201.0,S,True,20S beta catalytic Thr1 pocket
+b5,190,G,pbs-5,202.0,G,True,20S beta catalytic Thr1 pocket
+b5,226,D,pbs-5,238.0,D,True,20S beta catalytic Thr1 pocket
+b5,228,Y,pbs-5,240.0,G,False,20S beta catalytic Thr1 pocket
+b5,229,S,pbs-5,241.0,S,True,20S beta catalytic Thr1 pocket
+b5,230,G,pbs-5,242.0,G,True,20S beta catalytic Thr1 pocket
+a1,1,M,pas-1,1.0,M,True,20S alpha-ring gate (N-term 1-12)
+a1,2,S,pas-1,2.0,S,True,20S alpha-ring gate (N-term 1-12)
+a1,3,R,pas-1,3.0,R,True,20S alpha-ring gate (N-term 1-12)
+a1,4,G,pas-1,4.0,G,True,20S alpha-ring gate (N-term 1-12)
+a1,5,S,pas-1,5.0,S,True,20S alpha-ring gate (N-term 1-12)
+a1,6,S,pas-1,6.0,S,True,20S alpha-ring gate (N-term 1-12)
+a1,7,A,pas-1,7.0,A,True,20S alpha-ring gate (N-term 1-12)
+a1,8,G,pas-1,8.0,G,True,20S alpha-ring gate (N-term 1-12)
+a1,9,F,pas-1,9.0,F,True,20S alpha-ring gate (N-term 1-12)
+a1,10,D,pas-1,10.0,D,True,20S alpha-ring gate (N-term 1-12)
+a1,11,R,pas-1,11.0,R,True,20S alpha-ring gate (N-term 1-12)
+a1,12,H,pas-1,12.0,H,True,20S alpha-ring gate (N-term 1-12)
+a2,1,M,pas-2,1.0,M,True,20S alpha-ring gate (N-term 1-12)
+a2,2,A,pas-2,2.0,G,False,20S alpha-ring gate (N-term 1-12)
+a2,3,E,pas-2,3.0,D,False,20S alpha-ring gate (N-term 1-12)
+a2,4,R,pas-2,4.0,H,False,20S alpha-ring gate (N-term 1-12)
+a2,5,G,pas-2,,,False,20S alpha-ring gate (N-term 1-12)
+a2,6,Y,pas-2,5.0,Y,True,20S alpha-ring gate (N-term 1-12)
+a2,7,S,pas-2,6.0,G,False,20S alpha-ring gate (N-term 1-12)
+a2,8,F,pas-2,7.0,F,True,20S alpha-ring gate (N-term 1-12)
+a2,9,S,pas-2,8.0,S,True,20S alpha-ring gate (N-term 1-12)
+a2,10,L,pas-2,9.0,L,True,20S alpha-ring gate (N-term 1-12)
+a2,11,T,pas-2,10.0,T,True,20S alpha-ring gate (N-term 1-12)
+a2,12,T,pas-2,11.0,T,True,20S alpha-ring gate (N-term 1-12)
+a3,1,M,pas-3,1.0,M,True,20S alpha-ring gate (N-term 1-12)
+a3,2,S,pas-3,2.0,A,False,20S alpha-ring gate (N-term 1-12)
+a3,3,R,pas-3,3.0,R,True,20S alpha-ring gate (N-term 1-12)
+a3,4,R,pas-3,4.0,R,True,20S alpha-ring gate (N-term 1-12)
+a3,5,Y,pas-3,5.0,Y,True,20S alpha-ring gate (N-term 1-12)
+a3,6,D,pas-3,6.0,D,True,20S alpha-ring gate (N-term 1-12)
+a3,7,S,pas-3,7.0,S,True,20S alpha-ring gate (N-term 1-12)
+a3,8,R,pas-3,8.0,R,True,20S alpha-ring gate (N-term 1-12)
+a3,9,T,pas-3,9.0,T,True,20S alpha-ring gate (N-term 1-12)
+a3,10,T,pas-3,10.0,T,True,20S alpha-ring gate (N-term 1-12)
+a3,11,I,pas-3,11.0,I,True,20S alpha-ring gate (N-term 1-12)
+a3,12,F,pas-3,12.0,F,True,20S alpha-ring gate (N-term 1-12)
+a4,1,M,pas-4,1.0,M,True,20S alpha-ring gate (N-term 1-12)
+a4,2,S,pas-4,2.0,N,False,20S alpha-ring gate (N-term 1-12)
+a4,3,Y,pas-4,4.0,Y,True,20S alpha-ring gate (N-term 1-12)
+a4,4,D,pas-4,5.0,D,True,20S alpha-ring gate (N-term 1-12)
+a4,5,R,pas-4,6.0,R,True,20S alpha-ring gate (N-term 1-12)
+a4,6,A,pas-4,7.0,A,True,20S alpha-ring gate (N-term 1-12)
+a4,7,I,pas-4,8.0,I,True,20S alpha-ring gate (N-term 1-12)
+a4,8,T,pas-4,9.0,T,True,20S alpha-ring gate (N-term 1-12)
+a4,9,V,pas-4,10.0,I,False,20S alpha-ring gate (N-term 1-12)
+a4,10,F,pas-4,11.0,F,True,20S alpha-ring gate (N-term 1-12)
+a4,11,S,pas-4,12.0,S,True,20S alpha-ring gate (N-term 1-12)
+a4,12,P,pas-4,13.0,P,True,20S alpha-ring gate (N-term 1-12)
+a5,1,M,pas-5,1.0,M,True,20S alpha-ring gate (N-term 1-12)
+a5,2,F,pas-5,2.0,F,True,20S alpha-ring gate (N-term 1-12)
+a5,3,L,pas-5,3.0,L,True,20S alpha-ring gate (N-term 1-12)
+a5,4,T,pas-5,4.0,T,True,20S alpha-ring gate (N-term 1-12)
+a5,5,R,pas-5,5.0,R,True,20S alpha-ring gate (N-term 1-12)
+a5,6,S,pas-5,6.0,S,True,20S alpha-ring gate (N-term 1-12)
+a5,7,E,pas-5,7.0,E,True,20S alpha-ring gate (N-term 1-12)
+a5,8,Y,pas-5,8.0,Y,True,20S alpha-ring gate (N-term 1-12)
+a5,9,D,pas-5,9.0,D,True,20S alpha-ring gate (N-term 1-12)
+a5,10,R,pas-5,10.0,R,True,20S alpha-ring gate (N-term 1-12)
+a5,11,G,pas-5,11.0,G,True,20S alpha-ring gate (N-term 1-12)
+a5,12,V,pas-5,12.0,V,True,20S alpha-ring gate (N-term 1-12)
+a6,1,M,pas-6,1.0,M,True,20S alpha-ring gate (N-term 1-12)
+a6,2,F,pas-6,2.0,F,True,20S alpha-ring gate (N-term 1-12)
+a6,3,R,pas-6,3.0,R,True,20S alpha-ring gate (N-term 1-12)
+a6,4,N,pas-6,4.0,N,True,20S alpha-ring gate (N-term 1-12)
+a6,5,Q,pas-6,5.0,Q,True,20S alpha-ring gate (N-term 1-12)
+a6,6,Y,pas-6,6.0,Y,True,20S alpha-ring gate (N-term 1-12)
+a6,7,D,pas-6,7.0,D,True,20S alpha-ring gate (N-term 1-12)
+a6,8,N,pas-6,8.0,G,False,20S alpha-ring gate (N-term 1-12)
+a6,9,D,pas-6,9.0,D,True,20S alpha-ring gate (N-term 1-12)
+a6,10,V,pas-6,10.0,V,True,20S alpha-ring gate (N-term 1-12)
+a6,11,T,pas-6,11.0,T,True,20S alpha-ring gate (N-term 1-12)
+a6,12,V,pas-6,12.0,V,True,20S alpha-ring gate (N-term 1-12)
+a7,1,M,pas-7,1.0,M,True,20S alpha-ring gate (N-term 1-12)
+a7,2,S,pas-7,2.0,S,True,20S alpha-ring gate (N-term 1-12)
+a7,3,S,pas-7,3.0,S,True,20S alpha-ring gate (N-term 1-12)
+a7,4,I,pas-7,4.0,I,True,20S alpha-ring gate (N-term 1-12)
+a7,5,G,pas-7,5.0,G,True,20S alpha-ring gate (N-term 1-12)
+a7,6,T,pas-7,6.0,T,True,20S alpha-ring gate (N-term 1-12)
+a7,7,G,pas-7,7.0,G,True,20S alpha-ring gate (N-term 1-12)
+a7,8,Y,pas-7,8.0,Y,True,20S alpha-ring gate (N-term 1-12)
+a7,9,D,pas-7,9.0,D,True,20S alpha-ring gate (N-term 1-12)
+a7,10,L,pas-7,10.0,L,True,20S alpha-ring gate (N-term 1-12)
+a7,11,S,pas-7,11.0,A,False,20S alpha-ring gate (N-term 1-12)
+a7,12,A,pas-7,12.0,A,True,20S alpha-ring gate (N-term 1-12)

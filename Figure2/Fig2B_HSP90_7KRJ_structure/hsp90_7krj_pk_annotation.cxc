@@ -1,0 +1,59 @@
+# ChimeraX script for _wt_d9  (7KRJ, human HSP90AA1 numbering)
+# Protected LiP peptides mapped from DAF-21 (C. elegans) to human HSP90AA1:
+#   ce 76-88    -> 88-100    ATP pocket (contacts ATP in BOTH protomers)
+#   ce 163-170  -> 175-182   NTD, no partner contact in 7KRJ
+#   ce 591-601  -> 621-631   client interface: contacts GR in protomer B ONLY
+#   ce 664-687  -> 694-717   only 694-698 modelled in 7KRJ
+#   ce 688-699  -> 718-729   NOT modelled in 7KRJ (both chains end at 698)
+
+# --- 1. INITIALIZE & LOAD ---
+close session
+open 7KRJ
+hide
+show cartoons
+surface #1
+hide pseudobonds
+lighting flat
+lighting soft
+set bgColor white
+
+# --- 2. Tint Each Chain ---
+color #1/A #80B1D3 target s
+color #1/B #BEBADA target s
+color #1/C #8DD3C7 target s
+color #1/D #FDB462 target s
+
+# --- 3. SET BASE TRANSPARENCY ---
+transparency #1 85 target cs
+select clear
+
+# --- 4. VIEW ANGLE ---
+view matrix camera 0.15249,-0.98687,0.05318,150.84,-0.88751,-0.16041,-0.43196,-15.02,0.43482,0.018672,-0.90032,-178.31
+
+# --- 5a. TWO-FOLD SYMMETRIC PEPTIDES -> paint on BOTH protomers ---
+# 88-100 contacts ATP (93,96,97,98) in chain A and in chain B; 175-182 and 694-698 have
+# no partner contact but are protected in the MS, so they stay on both chains.
+select #1/A,B:88-100,175-182,694-698
+name pk_symmetric sel
+color pk_symmetric purple
+transparency pk_symmetric 0 target cs
+select clear
+
+# --- 5b. CLIENT INTERFACE -> protomer B ONLY ---
+# GR (chain D) is within 4 A of 621,623,624,627,628,629,631 of chain B and of NO residue
+# of chain A in this range. Painting it on chain A implies a contact the model does not have.
+select #1/B:621-631
+name pk_client sel
+color pk_client purple
+transparency pk_client 0 target cs
+select clear
+
+# Optional, stricter: colour only the residues actually touching GR
+# select #1/B:621,623,624,627-629,631
+# name pk_client_contacts sel
+# color pk_client_contacts purple
+# transparency pk_client_contacts 0 target cs
+# select clear
+
+# Note: 718-729 (the MEEVD / TPR-binding peptide) is unmodelled in 7KRJ and cannot be
+# shown here. Use 7KW7 (HSP90-HSP70-HOP-GR), where HOP TPR2A clamps the MEEVD tail.

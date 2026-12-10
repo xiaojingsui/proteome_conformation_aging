@@ -1,0 +1,21 @@
+cluster,go_id,term,onto,label,n_in_cluster,cluster_PN_size,n_in_proteome,fold_vs_proteome,p,fdr,n_min_exception,shown_in_panel,branch,row
+aging + myosin-ts,GO:0022626,cytosolic ribosome,CC,Cytosolic ribosome,7,33,82,10.282705099778273,3.4025131008982235e-06,0.0032459974982569,False,True,Translation,1
+aging + polyQ,GO:0022626,cytosolic ribosome,CC,Cytosolic ribosome,25,127,82,9.695121951219512,4.1609944578297444e-19,3.969588712769575e-16,False,True,Translation,1
+aging only,GO:0022626,cytosolic ribosome,CC,Cytosolic ribosome,19,222,82,4.365102300312103,2.6838651370443286e-08,1.8288623862430636e-06,False,True,Translation,1
+all three,GO:0022626,cytosolic ribosome,CC,Cytosolic ribosome,14,46,82,14.753446447507953,1.1395716541546128e-13,1.0871513580635005e-10,False,True,Translation,1
+aging only,GO:0005761,mitochondrial ribosome,CC,Mitochondrial ribosome,10,222,48,3.9247630331753554,0.0001586575171786,0.0040907911186071,False,True,Translation,2
+aging + polyQ,GO:0002181,cytoplasmic translation,BP,Cytoplasmic translation,18,127,66,8.672727272727272,5.096815294260593e-13,2.413625198237627e-10,False,True,Translation,3
+aging only,GO:0002181,cytoplasmic translation,BP,Cytoplasmic translation,14,222,66,3.996122361051271,6.072089895622457e-06,0.0014377359519523,False,True,Translation,3
+aging + polyQ,GO:0006413,translational initiation,BP,Translational initiation,10,127,38,8.368421052631579,1.4787273318632774e-07,3.501297715778493e-05,False,True,Translation,4
+aging + polyQ,GO:0042254,ribosome biogenesis,BP,Ribosome biogenesis,15,127,142,3.3591549295774645,2.912605498953448e-05,0.005642511198427,False,True,Translation,5
+aging only,GO:0042254,ribosome biogenesis,BP,Ribosome biogenesis,23,222,142,3.051365062412389,1.001084907827225e-06,0.0003047588483685,False,True,Translation,5
+aging + myosin-ts,GO:0006457,protein folding,BP,Protein folding,6,33,86,8.403805496828754,5.965286653087997e-05,0.0317800646443263,False,True,Cytonuclear proteostasis,6
+aging + polyQ,GO:0006457,protein folding,BP,Protein folding,15,127,86,5.546511627906977,4.1324369481239726e-08,1.1741630848602914e-05,False,True,Cytonuclear proteostasis,6
+aging only,GO:0006457,protein folding,BP,Protein folding,13,222,86,2.847735038024909,0.0005076856331698,0.0441582891544853,False,True,Cytonuclear proteostasis,6
+all three,GO:0006457,protein folding,BP,Protein folding,12,46,86,12.05763397371082,1.0297173964077868e-10,8.777311086979975e-08,False,True,Cytonuclear proteostasis,6
+polyQ only,GO:0006457,protein folding,BP,Protein folding,9,75,86,5.621464487743558,2.38532383253843e-05,0.0078201924417529,False,True,Cytonuclear proteostasis,6
+polyQ only,GO:0005839,proteasome core complex,CC,Proteasome core complex,9,75,14,34.53185328185328,3.036074917050363e-13,2.8964154708660456e-10,False,True,Ubiquitin Proteasome System,7
+aging + polyQ,GO:0010498,proteasomal protein catabolic process,BP,Proteasomal protein catabolic process,10,127,85,3.741176470588236,0.0002792600713418,0.0425073722878228,False,True,Ubiquitin Proteasome System,8
+aging only,GO:0010498,proteasomal protein catabolic process,BP,Proteasomal protein catabolic process,13,222,85,2.881237803178143,0.0004517775583468,0.0401140823682101,False,True,Ubiquitin Proteasome System,8
+polyQ only,GO:0010498,proteasomal protein catabolic process,BP,Proteasomal protein catabolic process,13,75,85,8.215421303656598,2.798386794440654e-09,3.975574839302023e-06,False,True,Ubiquitin Proteasome System,8
+aging only,GO:0016567,protein ubiquitination,BP,Protein ubiquitination,11,222,59,3.5123303076552337,0.0002131341811173,0.0232917405108258,False,True,Ubiquitin Proteasome System,9

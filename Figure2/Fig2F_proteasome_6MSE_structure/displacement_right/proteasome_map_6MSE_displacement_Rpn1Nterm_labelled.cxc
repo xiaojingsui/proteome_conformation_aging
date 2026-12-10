@@ -1,0 +1,110 @@
+# Ca displacement painted on the substrate-engaged 26S proteasome
+# Geometry: 6MSE (state E_B) - the same particle, state and camera as the PK figure.
+# Values: per-residue Ca displacement substrate-free -> substrate-engaged E_D2
+#   (6MSK), transferred by chain/residue. 13041 of 13402 residues carry a
+#   value; the rest are unmodelled in the substrate-free reference and take the
+#   no-value grey.
+#   Substrate-free reference: 5GJR (human 26S resting state, 3.5 A) for every
+#   residue except the segments below, which 5GJR does not model and which are
+#   referenced instead to 9NKF (human substrate-free 26S, SA-like, 2.9 A):
+#     Rpn1 (chain f) residues 1-105
+#     Rpn3 (chain V) residues 54-56, 102-103, 117-159, 497
+#   Those segments are referenced to a DIFFERENT resting-state model from their
+#   neighbours. The two depositions are independent, and where both model the same
+#   subunit their displacements disagree by several A, so read a spliced segment as
+#   "this region moves by about this much", not as a residue-level number
+#   comparable to the residue next to it. Per-subunit disagreement:
+#       Rpn1  713 shared residues, median disagreement 9.3 A, 95th pct 24.7 A
+#       Rpn3  395 shared residues, median disagreement 1.6 A, 95th pct 15.1 A
+# Regenerate with: python psm_displacement_Rpn1Nterm.py
+
+# --- 1. INITIALIZE & LOAD ---
+close session
+open 6MSE
+hide
+show cartoons
+surface #1
+hide pseudobonds
+lighting flat
+lighting soft
+set bgColor white
+
+# --- 2. REMOVE SUBSTRATE AND LIGANDS ---
+delete /u,v
+delete ligand
+delete ions
+delete solvent
+
+# --- 3. DISPLACEMENT COLOURING (0-45 A, values clamped at 45) ---
+open proteasome_map_6MSE_displacement_Rpn1Nterm.defattr
+color byattribute r:displacement #1 palette 0,#f4f4f4:11.25,#bbbbbb:22.5,#787878:33.75,#393939:45,#0a0a0a noValueColor #dfe6ea target as
+
+# single-hue alternatives - swap in one of these for the line above
+# color byattribute r:displacement #1 palette 0,#f8f3ed:11.25,#e3c7a5:22.5,#c29064:33.75,#8e572f:45,#432610 noValueColor #dfe6ea target as   # sepia
+# color byattribute r:displacement #1 palette 0,#eff4fa:11.25,#acc8e3:22.5,#6893c1:33.75,#2f5b8c:45,#0a2342 noValueColor #dfe6ea target as   # navy
+
+# --- 4. BASE TRANSPARENCY (same as the PK figure) ---
+# A single-hue ramp carries its signal in lightness alone, and 85% transparency
+# compresses exactly that channel. 40 keeps the pale core readable while the dark
+# movers still read; use 0 (fully opaque) if the panel is printed small.
+transparency #1 40 target cs
+
+# alternatives
+# transparency #1 0 target cs    # opaque - maximum gradient contrast
+# transparency #1 85 target cs   # matches the PK panel exactly, washes the ramp out
+
+# --- 5. VIEW ANGLE (identical to the PK figure) ---
+view matrix camera -0.21081,0.96803,-0.13597,101.93,0.82151,0.10006,-0.56134,-240.11,-0.52979,-0.23003,-0.81634,-443.47
+
+# --- 6. SAVE (unlabelled) ---
+save proteasome_map_6MSE_displacement_Rpn1Nterm.png width 2000 supersample 3 transparentBackground true
+
+# --- 7. SUBUNIT ANNOTATION WITH LEADER LINES ---
+# Each label sits outside the particle silhouette and is joined to its subunit by
+# a leader line ending in a dot on the residue it points at, so no label overlies
+# density that belongs to another chain.
+#
+# Labelled: only the subunits that MOVE - median Ca displacement >= 20 A - and are
+# visible in THIS view, 3 of the 7 that clear the threshold. Per-subunit medians
+# split cleanly by particle: every RP subunit is 10.0-42.9 A, every CP subunit
+# 1.1-2.5 A, so the 25 unlabelled subunits are the whole CP plus the RP subunits
+# below 20 A. The CP is the reference frame here, not a result - it is still
+# rendered, just not annotated.
+# Above threshold but facing away, so not labelled: Rpn10 (40 A median, 0 facing Ca), Rpn9 (35 A median, 0 facing Ca), Rpn8 (27 A median, 3 facing Ca), Rpn5 (23 A median, 17 facing Ca).
+#
+# A Ca counts as camera-facing if no Ca of a different chain lies within 6 A in
+# projection and >= 4 A nearer the camera; 5,277 of 13,402 Ca (39%) qualify.
+# Anchor = the camera-facing Ca nearest that subunit's camera-facing centroid in
+#          projection.
+# Layout = labels on an ellipse (a 172 A, b 232 A) about the projected particle
+#          centre, each at its own subunit's angle, pushed apart to a 10 deg minimum
+#          separation. Radial placement in angular order is what keeps the leaders
+#          from crossing: 0 leader crossings, 0 label-box overlaps, median leader
+#          113 A. Leaders and dots are drawn 25 A in front of the particle
+#          so they are never buried in the surface.
+#
+#   Rpn1   chain f  residue 765  median 42.9 A    823 camera-facing Ca   leader  113 A
+#   Rpn11  chain c  residue 119  median 26.3 A     51 camera-facing Ca   leader  157 A
+#   Rpn2   chain U  residue 749  median 24.5 A    729 camera-facing Ca   leader  111 A
+#
+# All of section 7 is tied to the camera in section 5. Change the view and rerun
+# psm_subunit_annotation.py: anchors, offsets and leader geometry all move.
+
+label delete
+
+# --- 7A. LABELS ---
+label #1/f:765 residues text "Rpn1" height 12 color black onTop true offset 92,59,85
+label #1/c:119 residues text "Rpn11" height 12 color black onTop true offset -20,151,127
+label #1/U:749 residues text "Rpn2" height 12 color black onTop true offset -49,103,99
+
+# --- 7B. LEADER LINES AND ANCHOR DOTS ---
+# 6 shape models, #2 onward. 'close #2-7' removes them all.
+shape cylinder radius 0.55 height 106.0 center 260.06,233.51,30.51 axis 0.3866,0.7286,-0.5654 color black name "leader Rpn1"
+shape sphere radius 1.9 center 239.58,194.91,60.46 color black name "tip Rpn1"
+shape cylinder radius 0.55 height 150.2 center 356.56,154.83,68.54 axis 0.9704,0.0904,-0.2238 color black name "leader Rpn11"
+shape sphere radius 1.9 center 283.66,148.04,85.35 color black name "tip Rpn11"
+shape cylinder radius 0.55 height 103.9 center 379.76,134.38,78.74 axis 0.9897,-0.0405,-0.1370 color black name "leader Rpn2"
+shape sphere radius 1.9 center 328.35,136.49,85.85 color black name "tip Rpn2"
+
+# --- 7C. SAVE ---
+save proteasome_map_6MSE_displacement_Rpn1Nterm_labelled.png width 2000 supersample 3 transparentBackground true

@@ -1,0 +1,19 @@
+protein,side,chain,human_gene,source,polyq_d6,polyq_d9,wt_d6,wt_d9
+RACK1,coll,Rg,RACK1,Ikeuchi2019 head-to-head,119-125(more);250-257(less);20-25(less),119-125(more);250-257(less);302-308(less);186-194(less);186-196(less);186-207(less);88-99(less);219-225(less);144-155(less);20-25(less),119-125(more);250-257(less);20-25(less),119-125(more);250-257(less);186-194(less);219-225(less);144-155(less);20-25(less)
+RACK1,lead,Sg,RACK1,Juszkiewicz2018 interface 2; Ikeuchi2019 head-to-head,119-125(more);250-257(less);20-25(less),119-125(more);250-257(less);302-308(less);186-194(less);186-196(less);186-207(less);88-99(less);219-225(less);144-155(less);20-25(less),119-125(more);250-257(less);20-25(less),119-125(more);250-257(less);186-194(less);219-225(less);144-155(less);20-25(less)
+eL27,lead,LZ,RPL27,Ikeuchi2019 60S-40S,37-52(less),29-36(less);37-52(less),37-52(less),37-52(less)
+eS1,lead,SB,RPS3A,Juszkiewicz2018 interface 1,250-261(less),66-83(less),250-261(less),
+eS10,coll,RK,RPS10,Juszkiewicz2018 interface 2,,100-115(more);72-80(less);13-24(less),100-115(more),100-115(more);72-80(less)
+eS17,lead,SR,RPS17,Ikeuchi2019 platform-to-platform,,50-59(less);82-97(less),,
+eS21,coll,RV,RPS21,Ikeuchi2019 platform-to-platform,65-71(less);64-71(less),65-71(less);64-71(less),65-71(less);64-71(less),65-71(less);64-71(less)
+eS26,lead,Sa,RPS26,Juszkiewicz2018 interface 1,43-51(less),71-77(more);52-62(more);105-113(less);52-66(less);43-51(less),105-113(less);43-51(less),105-113(less);52-66(less);43-51(less)
+eS27,lead,Sb,RPS27,Ikeuchi2019 body-to-body,5-14(less),5-14(less),62-68(more);5-14(less),
+eS28,lead,Sc,RPS28,Juszkiewicz2018 interface 1,,48-63(less);52-63(less),52-59(more),
+eS4,coll,RE,RPS4X,Ikeuchi2019 60S-40S,,56-63(less);12-22(less),,
+eS7,lead,SH,RPS7,Ikeuchi2019 body-to-body,,,125-142(less),169-178(more)
+uS10,coll,RU,RPS20,Juszkiewicz2018 interface 2; Ikeuchi2019 head-to-head,22-34(less),35-44(less);22-30(less);22-34(less);100-116(less);100-118(less);26-34(less),35-44(less);22-30(less);22-34(less),35-44(less);22-30(less);22-34(less);100-116(less)
+uS11,lead,SO,RPS14,Juszkiewicz2018 interface 1,,131-141(less);64-84(less),131-141(less),131-141(less)
+uS2,coll,RA,RPSA,Ikeuchi2019 platform-to-platform,223-244(more);272-281(less);265-271(less),223-244(more);196-204(more);103-111(more);272-281(less);179-186(less);265-271(less);78-85(less),223-244(more);272-281(less);265-271(less),223-244(more);103-111(more);91-102(less);90-97(less);272-281(less);129-137(less);129-138(less);78-85(less)
+uS3,coll,RD,RPS3,Juszkiewicz2018 interface 2,,53-62(less);19-27(less);11-18(less);30-40(less);27-40(less);41-47(less),,161-173(more);68-76(less);152-160(less);30-40(less);77-90(less)
+uS3,lead,SD,RPS3,Ikeuchi2019 head-to-head,,53-62(less);19-27(less);11-18(less);30-40(less);27-40(less);41-47(less),,161-173(more);68-76(less);152-160(less);30-40(less);77-90(less)
+uS4,coll,RJ,RPS9,Juszkiewicz2018 interface 1,156-172(less),156-172(less);61-69(less),156-172(less),156-172(less)

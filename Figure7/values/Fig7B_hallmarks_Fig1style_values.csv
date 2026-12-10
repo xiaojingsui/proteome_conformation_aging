@@ -1,0 +1,13 @@
+hallmark,n_altered,fold_enrichment,significant,limited_in_adult_soma
+Telomere attrition,1,0.2,False,True
+Stem cell exhaustion,2,0.701,False,True
+Cellular senescence,2,0.701,False,True
+Deregulated nutrient sensing,11,0.514,False,False
+Disabled macroautophagy,16,0.68,False,False
+Dysbiosis,31,1.159,False,False
+Chronic inflammation,43,0.988,False,False
+Epigenetic alterations,49,1.026,False,False
+Genomic instability,59,0.88,False,False
+Mitochondrial dysfunction,68,1.019,False,False
+Altered intercellular communication,109,0.762,False,False
+Loss of proteostasis (PN),443,1.117,True,False

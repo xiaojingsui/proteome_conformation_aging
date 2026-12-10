@@ -1,0 +1,191 @@
+gene,uniprot,track,residue,aa,sip1_residue,sip1_aa
+hsp-16.1,P34696,β4/β8 IXI pocket,61,P,64,P
+hsp-16.1,P34696,β4/β8 IXI pocket,64,L,67,L
+hsp-16.1,P34696,β4/β8 IXI pocket,65,K,68,K
+hsp-16.1,P34696,β4/β8 IXI pocket,66,I,69,V
+hsp-16.1,P34696,β4/β8 IXI pocket,67,N,70,N
+hsp-16.1,P34696,β4/β8 IXI pocket,68,L,71,L
+hsp-16.1,P34696,β4/β8 IXI pocket,69,D,72,E
+hsp-16.1,P34696,β4/β8 IXI pocket,70,G,73,G
+hsp-16.1,P34696,β4/β8 IXI pocket,104,V,107,L
+hsp-16.1,P34696,β4/β8 IXI pocket,107,V,110,I
+hsp-16.1,P34696,β4/β8 IXI pocket,108,A,111,H
+hsp-16.1,P34696,β4/β8 IXI pocket,109,S,112,T
+hsp-16.1,P34696,β4/β8 IXI pocket,110,N,113,V
+hsp-16.1,P34696,β4/β8 IXI pocket,111,L,114,I
+hsp-16.1,P34696,β4/β8 IXI pocket,112,S,115,N
+hsp-16.1,P34696,β4/β8 IXI pocket,113,E,116,K
+hsp-16.1,P34696,β6+7 dimer interface,83,T,86,T
+hsp-16.1,P34696,β6+7 dimer interface,85,H,88,H
+hsp-16.1,P34696,β6+7 dimer interface,86,G,89,G
+hsp-16.1,P34696,β6+7 dimer interface,87,Y,90,F
+hsp-16.1,P34696,β6+7 dimer interface,88,S,91,S
+hsp-16.1,P34696,β6+7 dimer interface,89,K,92,K
+hsp-16.1,P34696,β6+7 dimer interface,90,K,93,R
+hsp-16.1,P34696,β6+7 dimer interface,91,S,94,S
+hsp-16.1,P34696,β6+7 dimer interface,92,F,95,F
+hsp-16.1,P34696,β6+7 dimer interface,93,S,96,T
+hsp-16.1,P34696,β6+7 dimer interface,94,R,97,R
+hsp-16.1,P34696,β6+7 dimer interface,95,V,98,Q
+hsp-16.1,P34696,β6+7 dimer interface,97,L,100,T
+hsp-16.1,P34696,C-term IXI motif,128,Q,132,T
+hsp-16.1,P34696,C-term IXI motif,129,G,133,V
+hsp-16.1,P34696,C-term IXI motif,130,R,134,R
+hsp-16.1,P34696,C-term IXI motif,131,S,135,A
+hsp-16.1,P34696,C-term IXI motif,132,I,136,L
+hsp-16.1,P34696,C-term IXI motif,133,P,137,P
+hsp-16.1,P34696,C-term IXI motif,134,I,138,I
+hsp-16.1,P34696,C-term IXI motif,135,Q,139,H
+hsp-16.1,P34696,C-term IXI motif,136,Q,140,T
+hsp-16.1,P34696,C-term IXI motif,137,A,141,S
+hsp-16.1,P34696,strand β2,43-45,,46-48,
+hsp-16.1,P34696,strand β3,47-55,,50-58,
+hsp-16.1,P34696,strand β4,64-69,,67-72,
+hsp-16.1,P34696,strand β5,72-82,,75-85,
+hsp-16.1,P34696,strand β6+7,84-97,,87-100,
+hsp-16.1,P34696,strand β8,108-111,,111-114,
+hsp-16.1,P34696,strand β9,115-123,,118-126,
+hsp-16.1,P34696,region NTR,1-42,,,
+hsp-16.1,P34696,region ACD,43-123,,,
+hsp-16.1,P34696,region CTR,124-145,,,
+hsp-16.48,P02513,β4/β8 IXI pocket,65,P,64,P
+hsp-16.48,P02513,β4/β8 IXI pocket,68,L,67,L
+hsp-16.48,P02513,β4/β8 IXI pocket,69,K,68,K
+hsp-16.48,P02513,β4/β8 IXI pocket,70,I,69,V
+hsp-16.48,P02513,β4/β8 IXI pocket,71,E,70,N
+hsp-16.48,P02513,β4/β8 IXI pocket,72,L,71,L
+hsp-16.48,P02513,β4/β8 IXI pocket,73,D,72,E
+hsp-16.48,P02513,β4/β8 IXI pocket,74,G,73,G
+hsp-16.48,P02513,β4/β8 IXI pocket,108,L,107,L
+hsp-16.48,P02513,β4/β8 IXI pocket,111,V,110,I
+hsp-16.48,P02513,β4/β8 IXI pocket,112,K,111,H
+hsp-16.48,P02513,β4/β8 IXI pocket,113,S,112,T
+hsp-16.48,P02513,β4/β8 IXI pocket,114,A,113,V
+hsp-16.48,P02513,β4/β8 IXI pocket,115,I,114,I
+hsp-16.48,P02513,β4/β8 IXI pocket,116,S,115,N
+hsp-16.48,P02513,β4/β8 IXI pocket,117,N,116,K
+hsp-16.48,P02513,β6+7 dimer interface,87,S,86,T
+hsp-16.48,P02513,β6+7 dimer interface,89,H,88,H
+hsp-16.48,P02513,β6+7 dimer interface,90,G,89,G
+hsp-16.48,P02513,β6+7 dimer interface,91,Y,90,F
+hsp-16.48,P02513,β6+7 dimer interface,92,S,91,S
+hsp-16.48,P02513,β6+7 dimer interface,93,K,92,K
+hsp-16.48,P02513,β6+7 dimer interface,94,R,93,R
+hsp-16.48,P02513,β6+7 dimer interface,95,S,94,S
+hsp-16.48,P02513,β6+7 dimer interface,96,F,95,F
+hsp-16.48,P02513,β6+7 dimer interface,97,S,96,T
+hsp-16.48,P02513,β6+7 dimer interface,98,K,97,R
+hsp-16.48,P02513,β6+7 dimer interface,99,M,98,Q
+hsp-16.48,P02513,β6+7 dimer interface,101,L,100,T
+hsp-16.48,P02513,C-term IXI motif,133,R,134,R
+hsp-16.48,P02513,C-term IXI motif,134,S,135,A
+hsp-16.48,P02513,C-term IXI motif,135,I,136,L
+hsp-16.48,P02513,C-term IXI motif,136,P,137,P
+hsp-16.48,P02513,C-term IXI motif,137,I,138,I
+hsp-16.48,P02513,C-term IXI motif,138,N,139,H
+hsp-16.48,P02513,C-term IXI motif,139,F,140,T
+hsp-16.48,P02513,C-term IXI motif,140,V,141,S
+hsp-16.48,P02513,strand β2,47-49,,46-48,
+hsp-16.48,P02513,strand β3,51-59,,50-58,
+hsp-16.48,P02513,strand β4,68-73,,67-72,
+hsp-16.48,P02513,strand β5,76-86,,75-85,
+hsp-16.48,P02513,strand β6+7,88-101,,87-100,
+hsp-16.48,P02513,strand β8,112-115,,111-114,
+hsp-16.48,P02513,strand β9,119-127,,118-126,
+hsp-16.48,P02513,region NTR,1-46,,,
+hsp-16.48,P02513,region ACD,47-127,,,
+hsp-16.48,P02513,region CTR,128-143,,,
+hsp-16.2,P06582,β4/β8 IXI pocket,61,P,64,P
+hsp-16.2,P06582,β4/β8 IXI pocket,64,L,67,L
+hsp-16.2,P06582,β4/β8 IXI pocket,65,K,68,K
+hsp-16.2,P06582,β4/β8 IXI pocket,66,I,69,V
+hsp-16.2,P06582,β4/β8 IXI pocket,67,N,70,N
+hsp-16.2,P06582,β4/β8 IXI pocket,68,L,71,L
+hsp-16.2,P06582,β4/β8 IXI pocket,69,D,72,E
+hsp-16.2,P06582,β4/β8 IXI pocket,70,G,73,G
+hsp-16.2,P06582,β4/β8 IXI pocket,104,V,107,L
+hsp-16.2,P06582,β4/β8 IXI pocket,107,V,110,I
+hsp-16.2,P06582,β4/β8 IXI pocket,108,A,111,H
+hsp-16.2,P06582,β4/β8 IXI pocket,109,S,112,T
+hsp-16.2,P06582,β4/β8 IXI pocket,110,N,113,V
+hsp-16.2,P06582,β4/β8 IXI pocket,111,L,114,I
+hsp-16.2,P06582,β4/β8 IXI pocket,112,S,115,N
+hsp-16.2,P06582,β4/β8 IXI pocket,113,E,116,K
+hsp-16.2,P06582,β6+7 dimer interface,83,T,86,T
+hsp-16.2,P06582,β6+7 dimer interface,85,H,88,H
+hsp-16.2,P06582,β6+7 dimer interface,86,G,89,G
+hsp-16.2,P06582,β6+7 dimer interface,87,Y,90,F
+hsp-16.2,P06582,β6+7 dimer interface,88,S,91,S
+hsp-16.2,P06582,β6+7 dimer interface,89,K,92,K
+hsp-16.2,P06582,β6+7 dimer interface,90,K,93,R
+hsp-16.2,P06582,β6+7 dimer interface,91,S,94,S
+hsp-16.2,P06582,β6+7 dimer interface,92,F,95,F
+hsp-16.2,P06582,β6+7 dimer interface,93,S,96,T
+hsp-16.2,P06582,β6+7 dimer interface,94,R,97,R
+hsp-16.2,P06582,β6+7 dimer interface,95,V,98,Q
+hsp-16.2,P06582,β6+7 dimer interface,97,L,100,T
+hsp-16.2,P06582,C-term IXI motif,128,Q,132,T
+hsp-16.2,P06582,C-term IXI motif,129,G,133,V
+hsp-16.2,P06582,C-term IXI motif,130,R,134,R
+hsp-16.2,P06582,C-term IXI motif,131,S,135,A
+hsp-16.2,P06582,C-term IXI motif,132,I,136,L
+hsp-16.2,P06582,C-term IXI motif,133,P,137,P
+hsp-16.2,P06582,C-term IXI motif,134,I,138,I
+hsp-16.2,P06582,C-term IXI motif,135,Q,139,H
+hsp-16.2,P06582,strand β2,43-45,,46-48,
+hsp-16.2,P06582,strand β3,47-55,,50-58,
+hsp-16.2,P06582,strand β4,64-69,,67-72,
+hsp-16.2,P06582,strand β5,72-82,,75-85,
+hsp-16.2,P06582,strand β6+7,84-97,,87-100,
+hsp-16.2,P06582,strand β8,108-111,,111-114,
+hsp-16.2,P06582,strand β9,115-123,,118-126,
+hsp-16.2,P06582,region NTR,1-42,,,
+hsp-16.2,P06582,region ACD,43-123,,,
+hsp-16.2,P06582,region CTR,124-145,,,
+hsp-16.41,P06581,β4/β8 IXI pocket,65,P,64,P
+hsp-16.41,P06581,β4/β8 IXI pocket,68,L,67,L
+hsp-16.41,P06581,β4/β8 IXI pocket,69,K,68,K
+hsp-16.41,P06581,β4/β8 IXI pocket,70,I,69,V
+hsp-16.41,P06581,β4/β8 IXI pocket,71,K,70,N
+hsp-16.41,P06581,β4/β8 IXI pocket,72,L,71,L
+hsp-16.41,P06581,β4/β8 IXI pocket,73,D,72,E
+hsp-16.41,P06581,β4/β8 IXI pocket,74,G,73,G
+hsp-16.41,P06581,β4/β8 IXI pocket,108,L,107,L
+hsp-16.41,P06581,β4/β8 IXI pocket,111,V,110,I
+hsp-16.41,P06581,β4/β8 IXI pocket,112,K,111,H
+hsp-16.41,P06581,β4/β8 IXI pocket,113,S,112,T
+hsp-16.41,P06581,β4/β8 IXI pocket,114,A,113,V
+hsp-16.41,P06581,β4/β8 IXI pocket,115,I,114,I
+hsp-16.41,P06581,β4/β8 IXI pocket,116,S,115,N
+hsp-16.41,P06581,β4/β8 IXI pocket,117,N,116,K
+hsp-16.41,P06581,β6+7 dimer interface,87,S,86,T
+hsp-16.41,P06581,β6+7 dimer interface,89,H,88,H
+hsp-16.41,P06581,β6+7 dimer interface,90,G,89,G
+hsp-16.41,P06581,β6+7 dimer interface,91,Y,90,F
+hsp-16.41,P06581,β6+7 dimer interface,92,L,91,S
+hsp-16.41,P06581,β6+7 dimer interface,93,K,92,K
+hsp-16.41,P06581,β6+7 dimer interface,94,R,93,R
+hsp-16.41,P06581,β6+7 dimer interface,95,S,94,S
+hsp-16.41,P06581,β6+7 dimer interface,96,F,95,F
+hsp-16.41,P06581,β6+7 dimer interface,97,S,96,T
+hsp-16.41,P06581,β6+7 dimer interface,98,K,97,R
+hsp-16.41,P06581,β6+7 dimer interface,99,M,98,Q
+hsp-16.41,P06581,β6+7 dimer interface,101,L,100,T
+hsp-16.41,P06581,C-term IXI motif,133,R,134,R
+hsp-16.41,P06581,C-term IXI motif,134,S,135,A
+hsp-16.41,P06581,C-term IXI motif,135,I,136,L
+hsp-16.41,P06581,C-term IXI motif,136,P,137,P
+hsp-16.41,P06581,C-term IXI motif,137,I,138,I
+hsp-16.41,P06581,C-term IXI motif,138,N,139,H
+hsp-16.41,P06581,C-term IXI motif,139,F,140,T
+hsp-16.41,P06581,C-term IXI motif,140,V,141,S
+hsp-16.41,P06581,strand β2,47-49,,46-48,
+hsp-16.41,P06581,strand β3,51-59,,50-58,
+hsp-16.41,P06581,strand β4,68-73,,67-72,
+hsp-16.41,P06581,strand β5,76-86,,75-85,
+hsp-16.41,P06581,strand β6+7,88-101,,87-100,
+hsp-16.41,P06581,strand β8,112-115,,111-114,
+hsp-16.41,P06581,strand β9,119-127,,118-126,
+hsp-16.41,P06581,region NTR,1-46,,,
+hsp-16.41,P06581,region ACD,47-127,,,
+hsp-16.41,P06581,region CTR,128-143,,,

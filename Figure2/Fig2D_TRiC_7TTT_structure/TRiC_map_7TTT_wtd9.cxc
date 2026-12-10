@@ -1,0 +1,57 @@
+# ChimeraX Script for _wt_d9
+# --- 1. INITIALIZE & LOAD ---
+close session
+open 7TTT
+hide
+show cartoons
+surface #1
+hide pseudobonds
+lighting flat
+lighting soft
+set bgColor white
+# --- 2. Color the Base Subunits (High Contrast Palette) ---
+# We apply these colors to the surface to distinguish chains
+# Alpha (CCT1) - Grey
+color #1/G #808080
+# Beta  (CCT2) - Green
+color #1/E #66BB6A
+# Gamma (CCT3) - Salmon
+color #1/H #DB7093
+# Delta (CCT4) - Light Blue
+color #1/F #EEDD82
+# Epsilon (CCT5) - crimson
+color #1/D #E2725B
+# Zeta  (CCT6) - Lavender
+color #1/I #FCCDE5
+# Eta   (CCT7) - Pink
+color #1/C #4682B4
+# Theta (CCT8) - purple
+color #1/B #9370DB
+# Color Tubulin Black
+color #1/A black
+# --- 3. SET BASE TRANSPARENCY ---
+transparency #1 85 target cs
+select clear
+# --- 4. VIEW ANGLE ---
+view matrix camera 0.21084,-0.97645,0.045688,194.25,0.97314,0.20525,-0.10423,131.81,0.092401,0.066438,0.9935,545.17
+
+# --- 5. ANNOTATE PK CHANGES (Blue & Purple Groups) ---
+
+# Define BLUE Group
+select #1/G:54-63
+select add #1/B:243-254
+name my_blue_regions sel
+color my_blue_regions #00aeef
+transparency my_blue_regions 0 target cs
+select clear
+
+# Define RED Group
+select #1/G:299-309
+select add #1/I:16-28
+select add #1/E:15-25,32-40,491-500,264-272,309-322,133-143
+select add #1/D:266-275,81-89,248-261,515-525
+select add #1/B:422-429,441-450,440-450
+name my_red_regions sel
+color my_red_regions purple
+transparency my_red_regions 0 target cs
+select clear

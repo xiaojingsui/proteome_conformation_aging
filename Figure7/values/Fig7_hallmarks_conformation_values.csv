@@ -1,0 +1,20 @@
+hallmark,n_altered,fold_enrichment,neglog10_adjp_colour,significant,label_A,label_B,limited_in_adult_soma,raw_p_fisher_one_sided,neglog10_raw_p
+Loss of proteostasis (PN),443,1.117,2.45,True,Loss of proteostasis (PN),Loss of proteostasis,False,0.0078,2.1079053973095196
+Altered intercellular communication,109,0.762,0.0,False,"Altered intercellular
+communication",Altered intercellular communication,False,,
+Mitochondrial dysfunction,68,1.019,0.0,False,"Mitochondrial
+dysfunction",Mitochondrial dysfunction,False,,
+Genomic instability,59,0.88,0.0,False,Genomic instability,Genomic instability,False,,
+Epigenetic alterations,49,1.026,0.0,False,"Epigenetic
+alterations",Epigenetic alterations,False,,
+Chronic inflammation,43,0.988,0.0,False,"Innate immunity / defense
+(inflammation analog)","Innate immunity / defense
+(inflammation analog)",False,,
+Dysbiosis,31,1.159,0.0,False,Dysbiosis,Dysbiosis,False,,
+Disabled macroautophagy,16,0.68,0.0,False,"Disabled
+macroautophagy",Disabled macroautophagy,False,,
+Deregulated nutrient sensing,11,0.514,0.0,False,"Deregulated
+nutrient sensing",Deregulated nutrient sensing,False,,
+Stem cell exhaustion,2,0.701,0.0,False,Stem cell exhaustion,Stem cell exhaustion,True,,
+Cellular senescence,2,0.701,0.0,False,Cellular senescence,Cellular senescence,True,,
+Telomere attrition,1,0.2,0.0,False,Telomere attrition,Telomere attrition,True,,

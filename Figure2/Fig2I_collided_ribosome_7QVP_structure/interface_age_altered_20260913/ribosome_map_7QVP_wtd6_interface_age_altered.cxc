@@ -1,0 +1,156 @@
+# ChimeraX script: human collided disome 7QVP, wt_d6 vs wt_d1 PK changes.
+# Pink = literature-defined collision interface: Juszkiewicz et al. 2018 Mol Cell (interface 1: eS1,uS11,eS26,eS28 leading | uS4 colliding;
+#   interface 2: RACK1 leading | uS3,uS10,eS10 colliding) + Ikeuchi et al. 2019 EMBO J (RACK1/uS3 leading | RACK1/uS10 colliding; eS7,eS27 leading;
+#   eS17 leading | uS2,eS21 colliding; eL27 leading | eS4 colliding).
+# 7QVP chains: R* = colliding 40S, S* = leading 40S, L* = leading 60S proteins, M* = colliding 60S proteins.
+# Age-altered regions of interface subunits are drawn ONLY on the ribosome copy engaged in the interface (RACK1, uS3: both copies);
+#   non-interface subunits keep both copies. Labels are placed ONLY on interface subunits carrying >2-fold (adj p<0.05) PK-altered peptides; anchor = altered residue nearest the camera.
+
+# ChimeraX Script for _wt_d6
+# --- 1. INITIALIZE & LOAD ---
+close session
+open 7QVP
+hide ribbons
+show atoms
+lighting flat
+lighting soft
+set bgColor white
+# --- 2. Color 60S & 40S ---
+# --- COLOR 60S (white) ---
+# Make the 60S (and everything initially) White and 90% Transparent
+color #1 white
+transparency #1 30 target a
+# --- COLOR 40S (Light Blue & SOLID) ---
+# Select the 40S chains
+select #1/RA,RB,RC,RD,RE,RF,RG,RH,RI,RJ,RK,RL,RN,RO,RP,RQ,RR,RS,RT,RU,RV,RW,RX,RY,RZ,Ra,Rb,Rc,Rd,Re,Rf,Rg,Rh,SA,SB,SC,SD,SE,SF,SG,SH,SI,SJ,SK,SL,SN,SO,SP,SQ,SR,SS,ST,SU,SV,SW,SX,SY,SZ,Sa,Sb,Sc,Sd,Se,Sg
+# Color them light blue
+color sel lightblue
+transparency sel 30 target a
+# Clear selection
+select clear
+# --- 3. COLOR INTERFACE (Pink & SOLID) ---
+select #1/LZ,RA,RD,RE,RJ,RK,RU,RV,Rg,SB,SD,SH,SO,SR,Sa,Sb,Sc,Sg
+color sel pink
+transparency sel 10 target a
+select clear
+# --- 4. VIEW ANGLE ---
+cofr #1
+
+# --- 5. ANNOTATE PK CHANGES (Blue & Purple Groups) ---
+
+# Define BLUE Group
+select #1/LR:20-36,22-32
+select add #1/MR:20-36,22-32
+select add #1/RA:223-244
+select add #1/Li:100-108,2-32
+select add #1/Mi:100-108,2-32
+select add #1/LB:301-312
+select add #1/MB:301-312
+select add #1/RC:126-135,23-38,5-14
+select add #1/SC:126-135,23-38,5-14
+select add #1/LJ:151-159
+select add #1/MJ:151-159
+select add #1/Rg:119-125
+select add #1/Sg:119-125
+select add #1/RQ:2-15
+select add #1/SQ:2-15
+select add #1/Sc:52-59
+select add #1/LH:125-136
+select add #1/MH:125-136
+select add #1/RG:99-107
+select add #1/SG:99-107
+select add #1/Sb:62-68
+select add #1/RK:100-115
+select add #1/Le:84-94
+select add #1/Me:84-94
+name my_blue_regions sel
+color my_blue_regions #00aeef
+transparency my_blue_regions 10 target a
+select clear
+
+# Define RED Group
+select #1/LF:149-157,226-245
+select add #1/MF:149-157,226-245
+select add #1/LW:3-12,28-35,81-93
+select add #1/MW:3-12,28-35,81-93
+select add #1/LC:267-274,268-274
+select add #1/MC:267-274,268-274
+select add #1/RT:130-136
+select add #1/ST:130-136
+select add #1/LS:163-171
+select add #1/MS:163-171
+select add #1/Sa:105-113,43-51
+select add #1/LT:137-155,70-79
+select add #1/MT:137-155,70-79
+select add #1/Rh:120-138
+select add #1/RA:272-281,265-271
+select add #1/LE:231-237,252-263
+select add #1/ME:231-237,252-263
+select add #1/SO:131-141
+select add #1/SB:250-261
+select add #1/RI:101-110,60-74
+select add #1/SI:101-110,60-74
+select add #1/LV:49-66
+select add #1/MV:49-66
+select add #1/LX:89-96,2-14,76-86
+select add #1/MX:89-96,2-14,76-86
+select add #1/RF:64-72,174-182,115-122,115-127
+select add #1/SF:64-72,174-182,115-122,115-127
+select add #1/Li:128-144,130-144,131-144
+select add #1/Mi:128-144,130-144,131-144
+select add #1/Rf:46-63
+select add #1/RV:65-71,64-71
+select add #1/LD:226-242,203-212
+select add #1/MD:226-242,203-212
+select add #1/LB:88-100,204-213,394-400,107-115
+select add #1/MB:88-100,204-213,394-400,107-115
+select add #1/LL:83-92,152-167,75-82
+select add #1/ML:83-92,152-167,75-82
+select add #1/LZ:37-52
+select add #1/LJ:20-32,127-136
+select add #1/MJ:20-32,127-136
+select add #1/RJ:156-172
+select add #1/Rg:250-257,20-25
+select add #1/Sg:250-257,20-25
+select add #1/Lr:76-84,47-58
+select add #1/Mr:76-84,47-58
+select add #1/SH:125-142
+select add #1/LO:164-172
+select add #1/MO:164-172
+select add #1/Sb:5-14
+select add #1/Lp:28-36,29-36
+select add #1/Mp:28-36,29-36
+select add #1/Ld:44-50
+select add #1/Md:44-50
+select add #1/LA:234-241,156-163,74-93,164-174,164-174,129-144,129-145
+select add #1/MA:234-241,156-163,74-93,164-174,164-174,129-144,129-145
+select add #1/RP:128-138
+select add #1/SP:128-138
+select add #1/Lg:30-36
+select add #1/Mg:30-36
+select add #1/RS:95-106
+select add #1/SS:95-106
+select add #1/RU:35-44,22-30,22-34
+name my_red_regions sel
+color my_red_regions purple
+transparency my_red_regions 10 target a
+select clear
+
+# --- 6. LABEL literature-defined interface subunits that carry age-altered (>2-fold, adj p<0.05) PK peptides ---
+label delete
+graphics quality 1
+windowsize 1600 1000
+view matrix camera -0.19401,0.030906,0.98051,1665.3,0.4934,0.86696,0.070307,431.15,-0.84789,0.49742,-0.18345,78.347
+label #1/SO:131 text "uS11 (lead.) ↓" height 12 color #1a237e bgColor white offset 8,8,30
+label #1/Sa:47 text "eS26 (lead.) ↓" height 12 color #1a237e bgColor white offset 8,8,30
+label #1/Sc:52 text "eS28 (lead.) ↑" height 12 color #1a237e bgColor white offset 8,8,30
+label #1/RJ:157 text "uS4 (coll.) ↓" height 12 color #c2185b bgColor white offset 8,8,30
+label #1/Sg:119 text "RACK1 (lead.) ↓" height 12 color #1a237e bgColor white offset 8,8,30
+label #1/RU:44 text "uS10 (coll.) ↓" height 12 color #c2185b bgColor white offset 8,8,30
+label #1/Rg:25 text "RACK1 (coll.) ↓" height 12 color #c2185b bgColor white offset 8,8,30
+label #1/SH:133 text "eS7 (lead.) ↓" height 12 color #1a237e bgColor white offset 8,8,30
+label #1/Sb:6 text "eS27 (lead.) ↓" height 12 color #1a237e bgColor white offset 8,8,30
+label #1/RV:70 text "eS21 (coll.) ↓" height 12 color #c2185b bgColor white offset 8,8,30
+label #1/LZ:37 text "eL27 (lead.) ↓" height 12 color #1a237e bgColor white offset 8,8,30
+save ribosome_map_7QVP_wtd6_interface_age_altered_front.png width 3200 height 2000 supersample 3 transparentBackground false
+2dlabels text "Pink: literature-defined collision interface (Juszkiewicz 2018; Ikeuchi 2019)   Purple: less PK-accessible   Blue: more PK-accessible   Labels: interface subunits with >2-fold PK change (↓ mostly less, ↑ mostly more accessible)" xpos 0.02 ypos 0.03 size 14 color black

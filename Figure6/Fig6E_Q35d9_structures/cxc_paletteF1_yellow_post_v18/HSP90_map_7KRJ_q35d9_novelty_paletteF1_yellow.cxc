@@ -1,0 +1,40 @@
+# HSP90_map_7KRJ_q35d9_novelty_paletteF1_yellow.cxc  (palette F1 (yellow), 26 Oct 2026)
+# Q35 day 9 vs WT day 1, coloured by whether the region is also changed in WT day 9
+# PK accessibility: purple = less accessible, #00aeef = more accessible (adj p <= 0.05, >= 2-fold)
+# purple / cyan #00aeef = changed in both WT d9 and Q35 d9 (colour = Q35 direction)
+# red #D7301F (less) / yellow #F0E442 (more) = changed in Q35 d9 only (new)
+close session
+open 7KRJ
+hide
+show cartoons
+surface #1
+hide pseudobonds
+lighting flat
+lighting soft
+set bgColor white
+# --- Tint each chain (surface) ---
+color #1/A #80B1D3 target s
+color #1/B #BEBADA target s
+color #1/C #8DD3C7 target s
+color #1/D #FDB462 target s
+# --- Base transparency ---
+transparency #1 85 target cs
+select clear
+# --- View ---
+view matrix camera 0.15249,-0.98687,0.05318,150.84,-0.88751,-0.16041,-0.43196,-15.02,0.43482,0.018672,-0.90032,-178.31
+# --- PK accessibility changes ---
+# 88-100 (ATP pocket) and 694-729 (CTD; only 694-698 modelled) on both protomers;
+# 621-631 (client interface) on protomer B only - GR contacts chain B, not A, in 7KRJ (as in hsp90_7krj_pk_annotation.cxc)
+select #1/A:88-100,694-729
+select add #1/B:88-100,621-631,694-729
+name pk_shared_purple sel
+color pk_shared_purple purple
+transparency pk_shared_purple 0 target cs
+select clear
+select #1/A:61-74,458-465,730-732
+select add #1/B:61-74,458-465,730-732
+select add #1/C:2-11,73-80
+name pk_new_purple sel
+color pk_new_purple #D7301F
+transparency pk_new_purple 0 target cs
+select clear

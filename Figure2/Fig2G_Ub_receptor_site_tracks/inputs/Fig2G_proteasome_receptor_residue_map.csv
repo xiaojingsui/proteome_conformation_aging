@@ -1,0 +1,39 @@
+gene,res_start,res_end,peptide,domain_region,direction,log2_aging_D1,adjP_day9
+RAD-23,30,36,K.ALVASEK.G,UBL (proteasome-docking),exposed (↑PK),0.8,2.0e-05
+RAD-23,37,46,K.GDDYAPELQK.L,UBL (proteasome-docking),exposed (↑PK),0.35,1.1e-02
+RAD-23,60,69,K.VGEVGFDSSK.F,UBL (proteasome-docking),exposed (↑PK),0.56,1.7e-06
+RAD-23,70,77,K.FVVVMLSK.R,UBL (proteasome-docking),exposed (↑PK),2.05,4.2e-03
+RAD-23,80,91,K.VTEVAPSSTVAT.A,UBL (proteasome-docking),exposed (↑PK),0.75,1.0e-06
+RAD-23,152,159,R.AAFWNPDR.A,UBA1,exposed (↑PK),1.25,5.2e-06
+RAD-23,210,221,R.ALIQQNPEMLAA.V,inter-domain / linker,exposed (↑PK),0.27,4.2e-02
+RAD-23,254,265,Q.GAGAAAGNAPER.N,inter-domain / linker,exposed (↑PK),0.67,7.7e-04
+RAD-23,316,323,F.IFSNLDEE.-,UBA2 (C-terminal),protected (↓PK),-0.27,2.0e-02
+RPN-1,2,10,M.VATTQQTPK.E,inter-domain / linker,exposed (↑PK),2.53,1.5e-04
+RPN-1,51,60,R.LSEPDTTLYK.P,N-terminal α-solenoid (NTD),exposed (↑PK),1.26,2.4e-07
+RPN-1,72,82,R.ASTTSMTSVPK.P,N-terminal α-solenoid (NTD),exposed (↑PK),1.19,5.3e-04
+RPN-1,96,108,K.EIFTSIVAPDVKK.L,N-terminal α-solenoid (NTD),exposed (↑PK),0.36,4.1e-02
+RPN-1,101,107,S.IVAPDVK.K,N-terminal α-solenoid (NTD),protected (↓PK),-0.57,3.3e-05
+RPN-1,134,148,L.GSHEPIGDWGHEYVR.H,N-terminal α-solenoid (NTD),protected (↓PK),-0.58,1.3e-02
+RPN-1,238,245,R.TALQLYLK.F,N-terminal α-solenoid (NTD),protected (↓PK),-0.41,9.3e-04
+RPN-1,337,348,K.SHLEHSRPFGNS.A,N-terminal α-solenoid (NTD); Toroid (PC-repeat) — contains T1 & T2 UBL/Ub docking sites,protected (↓PK),-0.49,7.4e-03
+RPN-1,376,385,K.MMAETEEASR.W,Toroid (PC-repeat) — contains T1 & T2 UBL/Ub docking sites,exposed (↑PK),0.71,4.0e-02
+RPN-1,377,385,M.M*AETEEASR.W,Toroid (PC-repeat) — contains T1 & T2 UBL/Ub docking sites,protected (↓PK),-0.42,1.5e-02
+RPN-1,419,429,D.RFLYINDDYIK.A,Toroid (PC-repeat) — contains T1 & T2 UBL/Ub docking sites,protected (↓PK),-0.29,2.7e-02
+RPN-1,421,429,F.LYINDDYIK.A,Toroid (PC-repeat) — contains T1 & T2 UBL/Ub docking sites,protected (↓PK),-0.27,3.2e-02
+RPN-1,467,473,R.VGSILGL.G,Toroid (PC-repeat) — contains T1 & T2 UBL/Ub docking sites,protected (↓PK),-1.05,3.5e-02
+RPN-1,597,606,C.AYAGTGNVLK.I,Toroid (PC-repeat) — contains T1 & T2 UBL/Ub docking sites,protected (↓PK),-0.81,8.7e-03
+RPN-1,615,625,C.SEHYETPAAEK.K,Toroid (PC-repeat) — contains T1 & T2 UBL/Ub docking sites; Disordered linker,protected (↓PK),-0.68,1.0e-05
+RPN-1,617,625,E.HYETPAAEK.K,Toroid (PC-repeat) — contains T1 & T2 UBL/Ub docking sites; Disordered linker,protected (↓PK),-0.34,2.3e-04
+RPN-1,657,673,A.GTPAPTGTPAVAPAAPR.R,Toroid (PC-repeat) — contains T1 & T2 UBL/Ub docking sites; Disordered linker,protected (↓PK),-0.52,1.1e-04
+RPN-1,674,681,R.RDLPGAAS.A,Toroid (PC-repeat) — contains T1 & T2 UBL/Ub docking sites; Disordered linker,protected (↓PK),-0.3,5.3e-04
+RPN-1,740,747,R.YGEPVIRR.A,inter-domain / linker,protected (↓PK),-0.4,3.6e-03
+RPN-1,823,832,R.IAQGLTHLGK.G,inter-domain / linker,exposed (↑PK),0.35,2.2e-02
+RPN-1,912,926,R.VGQAVDVVAQAGKPK.T,C-terminal domain (CTD),exposed (↑PK),0.49,1.9e-03
+RPN-1,968,980,K.KNPDYQPVVVSTK.K,C-terminal domain (CTD),exposed (↑PK),1.34,6.8e-06
+RPN-13,26,37,R.SRLEAGSGDTMR.K,Pru (Pleckstrin-like receptor for ubiquitin),exposed (↑PK),0.4,2.4e-02
+RPN-13,106,118,K.LFWIQDSTPDVDK.D,Pru (Pleckstrin-like receptor for ubiquitin),exposed (↑PK),0.97,1.1e-05
+RPN-13,108,118,F.WIQDSTPDVDK.D,Pru (Pleckstrin-like receptor for ubiquitin),protected (↓PK),-0.41,1.6e-03
+RPN-13,111,118,Q.DSTPDVDK.D,Pru (Pleckstrin-like receptor for ubiquitin),protected (↓PK),-0.27,8.6e-03
+RPN-13,232,238,Q.IFNNLGR.S,inter-domain / linker,protected (↓PK),-0.19,3.2e-02
+RPN-13,262,280,A.RNHAEELAPHLPTSDDPAR.E,DEUBAD (UCH37/UbH activator),exposed (↑PK),0.44,9.8e-03
+RPN-13,351,357,R.VDNPICR.R,inter-domain / linker,protected (↓PK),-1.17,4.1e-08
